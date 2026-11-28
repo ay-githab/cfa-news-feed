@@ -1,5 +1,68 @@
 [
  {
+  "guid": "2ea82c6548c7c0cf5908c5030259c1f3",
+  "title": "【WAM/ページ更新】ここdeサーチ WAM連絡板（施設向け）：差し替え1（11/29 03:48）",
+  "link": "https://www.wam.go.jp/content/wamnet/pcpub/top/kdmsys/jigyo/",
+  "category": "ページ更新",
+  "pub_iso": "2026-11-29T03:48:06.098895+09:00"
+ },
+ {
+  "guid": "f3ec865a101886d33a1c4820f8208326",
+  "title": "【WAM/ページ更新】ここdeサーチ WAM連絡板（自治体向け・要確認）：差し替え1（11/29 03:48）",
+  "link": "https://www.wam.go.jp/content/wamnet/pcpub/top/kdmsys/",
+  "category": "ページ更新",
+  "pub_iso": "2026-11-29T03:48:06.098895+09:00"
+ },
+ {
+  "guid": "453fd4986e7e3f958b58613f726cc8bf",
+  "title": "【こ家庁/ページ更新】保育DX調査研究（協議会・WG）：差し替え6（11/29 03:48）",
+  "link": "https://www.cfa.go.jp/policies/hoiku/hoiku-dx",
+  "category": "ページ更新",
+  "pub_iso": "2026-11-29T03:48:06.098895+09:00"
+ },
+ {
+  "guid": "1085e1914417d0fc20ecef7a70d90fef",
+  "title": "【こ家庁/ページ更新】監査に関する情報：差し替え2（11/29 03:48）",
+  "link": "https://www.cfa.go.jp/policies/hoiku/kansa",
+  "category": "ページ更新",
+  "pub_iso": "2026-11-29T03:48:06.098895+09:00"
+ },
+ {
+  "guid": "21368ce3d82732abf7fc16f4955bb9be",
+  "title": "【こ家庁/ページ更新】こ家庁 調達（役務）：差し替え12（11/29 03:48）",
+  "link": "https://www.cfa.go.jp/procurement/service",
+  "category": "ページ更新",
+  "pub_iso": "2026-11-29T03:48:06.098895+09:00"
+ },
+ {
+  "guid": "04710371110d64d8d51548f401bbe65c",
+  "title": "【デジタル庁/ページ更新】デジタル庁 共通機能の標準仕様：差し替え2（11/29 03:48）",
+  "link": "https://www.digital.go.jp/policies/local_governments/common-feature-specification",
+  "category": "ページ更新",
+  "pub_iso": "2026-11-29T03:48:06.098895+09:00"
+ },
+ {
+  "guid": "ebee708efa9f0328394ea26c1c970578",
+  "title": "【こ家庁/ページ更新】こ家庁 保育トップ（指針・要録様式・ガイドライン）：差し替え18（11/29 03:48）",
+  "link": "https://www.cfa.go.jp/policies/hoiku",
+  "category": "ページ更新",
+  "pub_iso": "2026-11-29T03:48:06.098895+09:00"
+ },
+ {
+  "guid": "425f29d39d724c17d74661454668c62b",
+  "title": "【こ家庁/ページ更新】こども誰でも通園制度：差し替え11（11/29 03:48）",
+  "link": "https://www.cfa.go.jp/policies/hoiku/daredemo-tsuen",
+  "category": "ページ更新",
+  "pub_iso": "2026-11-29T03:48:06.098895+09:00"
+ },
+ {
+  "guid": "b28e5eae410dac49dd2684820192f6dd",
+  "title": "【こ家庁/ページ更新】こども性暴力防止法（日本版DBS）ガイドライン：資料追加9・差し替え10・本文変更（11/29 03:48）",
+  "link": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou",
+  "category": "ページ更新",
+  "pub_iso": "2026-11-29T03:48:06.098895+09:00"
+ },
+ {
   "guid": "55029a08dac1928fc99886a054980e4f",
   "title": "【こ家庁/ページ更新】こ家庁 調達ポータル案内（入札公告・意見招請）：本文変更（11/27 17:03）",
   "link": "https://www.cfa.go.jp/procurement/portal",
@@ -985,68 +1048,5 @@
   "link": "https://www.digital.go.jp/policies/administrative_procedures_online",
   "category": "デジタル庁",
   "pub_iso": "2026-10-27T10:01:00+09:00"
- },
- {
-  "guid": "2d8c216f6526c419559585b52208cabe",
-  "title": "【こ家庁/会議等】こども家庭審議会障害児支援部会（第22回）の資料を掲載しました",
-  "link": "https://www.cfa.go.jp/councils/shingikai/shougaiji_shien/779b0299",
-  "category": "会議等",
-  "pub_iso": "2026-10-27T09:00:00+09:00"
- },
- {
-  "guid": "d146cb5b26f6c787d3e7b630904455db",
-  "title": "【こ家庁/会見】中司大臣記者会見（令和8年10月27日）を掲載しました",
-  "link": "https://www.cfa.go.jp/speech/6cf28e85",
-  "category": "会見",
-  "pub_iso": "2026-10-27T09:00:00+09:00"
- },
- {
-  "guid": "a3350606c417ea825b44ae27b84da2cb",
-  "title": "【こ家庁/会議等】第16回 子ども・子育て支援等分科会の会議資料を掲載しました",
-  "link": "https://www.cfa.go.jp/councils/shingikai/kodomo_kosodate/e6188e50",
-  "category": "会議等",
-  "pub_iso": "2026-10-26T09:00:00+09:00"
- },
- {
-  "guid": "ebedd6c43f30d2afd4956442277a1d3a",
-  "title": "【こ家庁/会議等】人工妊娠中絶一時金認定審査部会（第20回）の会議資料を掲載しました",
-  "link": "https://www.cfa.go.jp/councils/jinkoninshinchuzetsu-ichijikin/103de8b3",
-  "category": "会議等",
-  "pub_iso": "2026-10-26T09:00:00+09:00"
- },
- {
-  "guid": "14d8a4de044080ebb786db1eb71ca3a4",
-  "title": "【こ家庁/報道発表】青少年インターネット環境整備法の在り方等に関する検討ワーキンググループ（第10回）の開催について掲載しました",
-  "link": "https://www.cfa.go.jp/press/01b4cd27-9e4d-4e59-b692-273474c3953b",
-  "category": "報道発表",
-  "pub_iso": "2026-10-26T09:00:00+09:00"
- },
- {
-  "guid": "d6aad4bd1464b87a3aab2d2f89077ff4",
-  "title": "【こ家庁/会議等】青少年インターネット環境整備法の在り方等に関する検討ワーキンググループ（第10回）の開催案内を掲載しました",
-  "link": "https://www.cfa.go.jp/councils/internet-kaigi/010b1828",
-  "category": "会議等",
-  "pub_iso": "2026-10-26T09:00:00+09:00"
- },
- {
-  "guid": "72b18d5fefe14e3e40f572b5b47f97d5",
-  "title": "【こ家庁/ページ更新】保活情報連携基盤・過去説明会資料：差し替え11（10/25 03:02）",
-  "link": "https://www.cfa.go.jp/policies/hoiku/hokatsujoho-jichitaimuke/archive",
-  "category": "ページ更新",
-  "pub_iso": "2026-10-25T03:02:07.875363+09:00"
- },
- {
-  "guid": "7e339efda2fdb778567cad2755bd41fb",
-  "title": "【こ家庁/ページ更新】ここdeサーチ（こ家庁ページ）：差し替え1（10/25 03:02）",
-  "link": "https://www.cfa.go.jp/policies/kokoseido/kokodesearch",
-  "category": "ページ更新",
-  "pub_iso": "2026-10-25T03:02:07.875363+09:00"
- },
- {
-  "guid": "483ecb75821e5304e00422745b491be0",
-  "title": "【WAM/ページ更新】ここdeサーチ WAM連絡板（施設向け）：差し替え13（10/25 03:02）",
-  "link": "https://www.wam.go.jp/content/wamnet/pcpub/top/kdmsys/jigyo/",
-  "category": "ページ更新",
-  "pub_iso": "2026-10-25T03:02:07.875363+09:00"
  }
 ]
