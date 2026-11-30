@@ -1,5 +1,19 @@
 [
  {
+  "guid": "4195085647e2ca5ce72881c17fd7ee66",
+  "title": "【デジタル庁】デジタル庁を騙った詐欺メールや、マイナポータルを騙った偽サイト（フィッシング詐欺）にご注意ください",
+  "link": "https://services.digital.go.jp/mynaportal/news/88492d419c2a902c4f27f/",
+  "category": "デジタル庁",
+  "pub_iso": "2026-11-30T16:34:00+09:00"
+ },
+ {
+  "guid": "17295d5486085e55f71b0277b0532093",
+  "title": "【デジタル庁】AI時代における自動運転車の社会的ルールの在り方検討サブワーキンググループ（第7回）の開催情報と資料を掲載しました",
+  "link": "https://www.digital.go.jp/councils/mobility-subworking-group/381811c5-6db7-4cca-82d9-58b059286d5e",
+  "category": "デジタル庁",
+  "pub_iso": "2026-11-30T15:00:00+09:00"
+ },
+ {
   "guid": "2ea82c6548c7c0cf5908c5030259c1f3",
   "title": "【WAM/ページ更新】ここdeサーチ WAM連絡板（施設向け）：差し替え1（11/29 03:48）",
   "link": "https://www.wam.go.jp/content/wamnet/pcpub/top/kdmsys/jigyo/",
@@ -1034,19 +1048,5 @@
   "link": "https://www.cfa.go.jp/procurement",
   "category": "調達情報",
   "pub_iso": "2026-10-28T09:00:00+09:00"
- },
- {
-  "guid": "b1aa6cfde9a28d83f48ae04e684a431b",
-  "title": "【こ家庁/政策】「第44回青少年インターネット利用環境づくりフォーラムin熊本」の開催について掲載しました",
-  "link": "https://www.cfa.go.jp/policies/youth-kankyou/internet_use_gyouji/r08-forum",
-  "category": "政策",
-  "pub_iso": "2026-10-28T09:00:00+09:00"
- },
- {
-  "guid": "29ab24f6e515fd2fc63b75047f0f11f3",
-  "title": "【デジタル庁】「マイナポータル自治体手続申請サービス」の本格運用開始について掲載しました",
-  "link": "https://www.digital.go.jp/policies/administrative_procedures_online",
-  "category": "デジタル庁",
-  "pub_iso": "2026-10-27T10:01:00+09:00"
  }
 ]
