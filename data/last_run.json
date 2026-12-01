@@ -1,23 +1,23 @@
 {
  "scraper": {
   "status": "ok",
-  "at": "2026-12-01T06:11:35+09:00",
+  "at": "2026-12-01T19:39:13+09:00",
   "details": {
-   "news_pages": 2,
+   "news_pages": 3,
    "news_stop": "known_pages",
-   "news_new": 0,
+   "news_new": 4,
    "proc_pages": 2,
    "proc_stop": "known_pages",
    "proc_new": 0,
    "proc_relevant": 0,
    "rss": {
     "内閣府": "10 entries / 1 matched",
-    "厚労省": "130 entries / 0 matched",
-    "デジタル庁": "51 entries / 13 matched",
+    "厚労省": "133 entries / 0 matched",
+    "デジタル庁": "54 entries / 12 matched",
     "首相官邸": "25 entries / 0 matched"
    },
-   "history_written": 0,
-   "feed_added": 0,
+   "history_written": 4,
+   "feed_added": 4,
    "feed_total": 150,
    "cases_added": 0,
    "warnings": [],

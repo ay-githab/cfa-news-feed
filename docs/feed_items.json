@@ -1,5 +1,33 @@
 [
  {
+  "guid": "c6101b5b5cf841c757baa2f118bf5949",
+  "title": "【こ家庁/会見】中司大臣記者会見（令和8年12月1日）を掲載しました",
+  "link": "https://www.cfa.go.jp/speech/9423047c",
+  "category": "会見",
+  "pub_iso": "2026-12-01T09:00:00+09:00"
+ },
+ {
+  "guid": "049d1bb0712a91c0234732708c6d17b1",
+  "title": "【こ家庁/報道発表】令和8年度次世代育成支援対策施設整備交付金の内示について （第4次）掲載しました",
+  "link": "https://www.cfa.go.jp/press/24a26d83-a865-4ec7-923a-43cd89a66344",
+  "category": "報道発表",
+  "pub_iso": "2026-12-01T09:00:00+09:00"
+ },
+ {
+  "guid": "89708d111fc0b555b14b440caa969ed4",
+  "title": "【こ家庁/報道発表】令和8年度就学前教育・保育施設整備交付金の内示について （第4次）掲載しました",
+  "link": "https://www.cfa.go.jp/press/df2ab08f-c62d-4cad-ba8a-41ee81e0fbbc",
+  "category": "報道発表",
+  "pub_iso": "2026-12-01T09:00:00+09:00"
+ },
+ {
+  "guid": "f078980ff5ff5a938530eb7a4300e1a0",
+  "title": "【こ家庁/報道発表】令和8年度子ども・子育て支援施設整備交付金の内示について（第4次）掲載しました",
+  "link": "https://www.cfa.go.jp/press/44e2a47b-c2a3-48ee-9477-fa8886a9b2bc",
+  "category": "報道発表",
+  "pub_iso": "2026-12-01T09:00:00+09:00"
+ },
+ {
   "guid": "4195085647e2ca5ce72881c17fd7ee66",
   "title": "【デジタル庁】デジタル庁を騙った詐欺メールや、マイナポータルを騙った偽サイト（フィッシング詐欺）にご注意ください",
   "link": "https://services.digital.go.jp/mynaportal/news/88492d419c2a902c4f27f/",
@@ -1019,34 +1047,6 @@
   "title": "【こ家庁/会議等】児童厚生施設及び放課後児童クラブに関する専門委員会（第8回）を掲載しました",
   "link": "https://www.cfa.go.jp/councils/shingikai/kodomo_ibasho/jidoukan/5d5ae75e",
   "category": "会議等",
-  "pub_iso": "2026-10-28T09:00:00+09:00"
- },
- {
-  "guid": "ab689ef8cbacdb3ed1048ac9f9bc0da3",
-  "title": "【こ家庁/報道発表】児童厚生施設及び放課後児童クラブに関する専門委員会（第8回）について掲載しました",
-  "link": "https://www.cfa.go.jp/press/1a661ea3-dac7-4c0e-b3b6-d3ef735cfc45",
-  "category": "報道発表",
-  "pub_iso": "2026-10-28T09:00:00+09:00"
- },
- {
-  "guid": "2187538e048fc2ea038ec10ea987ecd9",
-  "title": "【こ家庁/会議等】第20回人工妊娠中絶一時金認定審査部会の議事要旨について掲載しました",
-  "link": "https://www.cfa.go.jp/councils/jinkoninshinchuzetsu-ichijikin/103de8b3",
-  "category": "会議等",
-  "pub_iso": "2026-10-28T09:00:00+09:00"
- },
- {
-  "guid": "b0ead7a9eacfe925f8bb00902e669076",
-  "title": "【こ家庁/報道発表】第20回 人工妊娠中絶一時金認定審査部会の審査結果について掲載しました",
-  "link": "https://www.cfa.go.jp/press/4359160a-5c32-4321-83a2-0b33852287a6",
-  "category": "報道発表",
-  "pub_iso": "2026-10-28T09:00:00+09:00"
- },
- {
-  "guid": "bd6ba42cfd1ba8c97a3a51a0868e5932",
-  "title": "【こ家庁/調達情報】意見招請：保育業務施設管理プラットフォームの運用・保守等業務（令和9年度～令和13年度）一式を掲載しました",
-  "link": "https://www.cfa.go.jp/procurement",
-  "category": "調達情報",
   "pub_iso": "2026-10-28T09:00:00+09:00"
  }
 ]
