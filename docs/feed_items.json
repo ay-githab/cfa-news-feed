@@ -1,5 +1,33 @@
 [
  {
+  "guid": "90af9c02a3406d7f807eeffc98bb8b53",
+  "title": "【こ家庁/ページ更新】こども性暴力防止法（日本版DBS）ガイドライン：資料追加2・本文変更（12/02 17:44）",
+  "link": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou",
+  "category": "ページ更新",
+  "pub_iso": "2026-12-02T17:44:49.294813+09:00"
+ },
+ {
+  "guid": "d87be99c7180c0d3e0b9a1877e59f83d",
+  "title": "【こ家庁/会議等】補償金・優生手術等一時金認定審査部会（第22回）の会議資料を掲載しました",
+  "link": "https://www.cfa.go.jp/councils/hoshokin-yuseishujutsu/2b888b82",
+  "category": "会議等",
+  "pub_iso": "2026-12-02T09:00:00+09:00"
+ },
+ {
+  "guid": "78432414085bf84142f941a2616e3d7d",
+  "title": "【こ家庁/報道発表】青少年インターネット環境の整備等に関する検討会（第73回）及び青少年インターネット環境整備法の在り方等に関する検討ワーキンググループ（第14回）の合同開催について掲載しました",
+  "link": "https://www.cfa.go.jp/press/506dc71d-9673-4ec6-bbeb-a219fd24396a",
+  "category": "報道発表",
+  "pub_iso": "2026-12-02T09:00:00+09:00"
+ },
+ {
+  "guid": "15a084940617ab27cc9618330aa8b91f",
+  "title": "【こ家庁/会議等】青少年インターネット環境の整備等に関する検討会 第73回会合 青少年インターネット環境整備法の在り方等に関する検討ワーキンググループ 第14回会合 合同会議の開催案内を掲載しました",
+  "link": "https://www.cfa.go.jp/councils/internet-kaigi/80d281fc",
+  "category": "会議等",
+  "pub_iso": "2026-12-02T09:00:00+09:00"
+ },
+ {
   "guid": "c6101b5b5cf841c757baa2f118bf5949",
   "title": "【こ家庁/会見】中司大臣記者会見（令和8年12月1日）を掲載しました",
   "link": "https://www.cfa.go.jp/speech/9423047c",
@@ -1020,33 +1048,5 @@
   "link": "https://www.cfa.go.jp/policies/hoiku/kansa",
   "category": "ページ更新",
   "pub_iso": "2026-10-28T17:16:49.738012+09:00"
- },
- {
-  "guid": "a9f9d58a19434777c65c63cd5c7ebb1f",
-  "title": "【デジタル庁/ページ更新】デジタル庁 データ要件・連携要件の標準仕様：本文変更（10/28 17:16）",
-  "link": "https://www.digital.go.jp/policies/local_governments/specification",
-  "category": "ページ更新",
-  "pub_iso": "2026-10-28T17:16:49.738012+09:00"
- },
- {
-  "guid": "0616bf9669f1f91346de6c23b0e941fd",
-  "title": "【こ家庁/ページ更新】こ家庁 保育トップ（指針・要録様式・ガイドライン）：本文変更（10/28 17:16）",
-  "link": "https://www.cfa.go.jp/policies/hoiku",
-  "category": "ページ更新",
-  "pub_iso": "2026-10-28T17:16:49.738012+09:00"
- },
- {
-  "guid": "271d9f9d98754536ea27038015c65294",
-  "title": "【デジタル庁】第6回先進的AI利活用アドバイザリーボードの議事要旨を掲載しました",
-  "link": "https://www.digital.go.jp/councils/ai-advisory-board/162953b0-3dc0-46a6-a24c-0e3a335e0495",
-  "category": "デジタル庁",
-  "pub_iso": "2026-10-28T15:00:00+09:00"
- },
- {
-  "guid": "c873fd6904ed1ab483aa968b3accdbb1",
-  "title": "【こ家庁/会議等】児童厚生施設及び放課後児童クラブに関する専門委員会（第8回）を掲載しました",
-  "link": "https://www.cfa.go.jp/councils/shingikai/kodomo_ibasho/jidoukan/5d5ae75e",
-  "category": "会議等",
-  "pub_iso": "2026-10-28T09:00:00+09:00"
  }
 ]
