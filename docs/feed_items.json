@@ -1,5 +1,54 @@
 [
  {
+  "guid": "c664ffbca0f681f64084443f4f91e8cd",
+  "title": "【首相官邸】木原内閣官房長官は第２回ＡＩ・デジタル改革推進会議を開催しました",
+  "link": "https://www.kantei.go.jp/jp/pages/20261207choukan_aidigital.html",
+  "category": "首相官邸",
+  "pub_iso": "2026-12-08T01:30:00+09:00"
+ },
+ {
+  "guid": "389c8df4190aa0374e6595a99ea65198",
+  "title": "【デジタル庁】AI・デジタル改革推進会議（第2回）の決定事項等（AI・デジタル改革中間整理の資料等）を掲載しました",
+  "link": "https://www.digital.go.jp/councils/ai_digital",
+  "category": "デジタル庁",
+  "pub_iso": "2026-12-07T18:37:00+09:00"
+ },
+ {
+  "guid": "9e4af93db415ffba3d30d5fa9396b8d6",
+  "title": "【デジタル庁】意見招請：PMH（自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub））に関する工程管理等支援業務を掲載しました",
+  "link": "https://www.digital.go.jp/procurement",
+  "category": "デジタル庁",
+  "pub_iso": "2026-12-07T15:00:00+09:00"
+ },
+ {
+  "guid": "d0a5c8bb1e57cd146d54ac71ee7e2585",
+  "title": "【こ家庁/報道発表】第15回こども性暴力防止法施行準備検討会の開催について掲載しました",
+  "link": "https://www.cfa.go.jp/press/b2ae8ed2-37d4-4678-b6c9-94c973b58691",
+  "category": "報道発表",
+  "pub_iso": "2026-12-07T09:00:00+09:00"
+ },
+ {
+  "guid": "1cfb25c63b8c4472cb72132fc869f2b5",
+  "title": "【こ家庁/会議等】こども性暴力防止法施行準備検討会（第15回）を掲載しました",
+  "link": "https://www.cfa.go.jp/councils/koseibo-jumbi/21189421",
+  "category": "会議等",
+  "pub_iso": "2026-12-07T09:00:00+09:00"
+ },
+ {
+  "guid": "a74a87fdac09f484bd5b84ad3b1923c5",
+  "title": "【こ家庁/報道発表】第17回ヒト受精胚等を用いる生殖補助医療研究等に関する専門委員会について掲載しました",
+  "link": "https://www.cfa.go.jp/press/4f8054ae-ebc6-432b-ae21-8ac003adfd76",
+  "category": "報道発表",
+  "pub_iso": "2026-12-07T09:00:00+09:00"
+ },
+ {
+  "guid": "4577d1248d5d946769e19ff9b94df0ba",
+  "title": "【こ家庁/会議等】青少年インターネット環境の整備等に関する検討会 第73回会合 青少年インターネット環境整備法の在り方等に関する検討ワーキンググループ 第14回会合 合同会議の会議資料を掲載しました",
+  "link": "https://www.cfa.go.jp/councils/internet-kaigi/80d281fc",
+  "category": "会議等",
+  "pub_iso": "2026-12-07T09:00:00+09:00"
+ },
+ {
   "guid": "d8e34cf9b319ab9de20570edf7a6cc49",
   "title": "【こ家庁/調達情報】一般競争入札：児童相談所と警察の情報共有・連携の実態とあり方に関する調査研究業務一式を掲載しました",
   "link": "https://www.cfa.go.jp/procurement/service",
@@ -999,54 +1048,5 @@
   "link": "https://www.cfa.go.jp/procurement/portal",
   "category": "調達情報",
   "pub_iso": "2026-11-04T09:00:00+09:00"
- },
- {
-  "guid": "5d71ccb05fbe0ae6a52ded22164e7fbd",
-  "title": "【こ家庁/報道発表】令和8年秋の叙勲受章者一覧について掲載しました",
-  "link": "https://www.cfa.go.jp/press/d57d945a-34a1-4ce9-b5c6-9ecc7a53eb69",
-  "category": "報道発表",
-  "pub_iso": "2026-11-03T09:00:00+09:00"
- },
- {
-  "guid": "17c0c8d94fb9873cb156fc65b20d85cd",
-  "title": "【デジタル庁】AI・デジタル改革推進会議（第1回）の議事録を掲載しました",
-  "link": "https://www.digital.go.jp/councils/ai_digital/1f3aa34a-786d-4b56-99a4-469f8f933f1c",
-  "category": "デジタル庁",
-  "pub_iso": "2026-11-02T17:16:00+09:00"
- },
- {
-  "guid": "a7dfb077327ec0f2999a902c78b02aea",
-  "title": "【こ家庁/会議等】児童厚生施設及び放課後児童クラブに関する専門委員会（第8回）資料を掲載しました",
-  "link": "https://www.cfa.go.jp/councils/shingikai/kodomo_ibasho/jidoukan/5d5ae75e",
-  "category": "会議等",
-  "pub_iso": "2026-11-02T09:00:00+09:00"
- },
- {
-  "guid": "e551e1967cc4de5beefa3879ae10efa6",
-  "title": "【こ家庁/会見】中司大臣記者会見（令和8年11月2日）を掲載しました",
-  "link": "https://www.cfa.go.jp/speech/ecb00d3b",
-  "category": "会見",
-  "pub_iso": "2026-11-02T09:00:00+09:00"
- },
- {
-  "guid": "c7b66ab9c63dfca3a8ae58b93b30fb87",
-  "title": "【こ家庁/会議等】第16回 子ども・子育て支援等分科会の議事概要を掲載しました",
-  "link": "https://www.cfa.go.jp/councils/shingikai/kodomo_kosodate/e6188e50",
-  "category": "会議等",
-  "pub_iso": "2026-11-02T09:00:00+09:00"
- },
- {
-  "guid": "13437fc834a1a486eb8e66b7df245c4b",
-  "title": "【こ家庁/報道発表】令和8年秋の褒章受章者一覧について掲載しました",
-  "link": "https://www.cfa.go.jp/press/8b5ac1c0-7d11-4b5b-ae36-2919c1a88ab5",
-  "category": "報道発表",
-  "pub_iso": "2026-11-02T09:00:00+09:00"
- },
- {
-  "guid": "108b309fd49eb533f6b62a8f9b00fcac",
-  "title": "【首相官邸】「オレンジリボン・児童虐待防止推進キャンペーン」に関する高市総理メッセージ",
-  "link": "https://www.kantei.go.jp/jp/105/discourse/20261101message.html",
-  "category": "首相官邸",
-  "pub_iso": "2026-11-01T09:00:00+09:00"
  }
 ]
