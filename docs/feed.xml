@@ -5,7 +5,28 @@
 <link>https://www.cfa.go.jp/news</link>
 <description>こども家庭庁の新着全量と、4省庁RSSのこども政策関連記事をまとめた非公式フィードです(社内情報収集用)</description>
 <language>ja</language>
-<lastBuildDate>Tue, 08 Dec 2026 13:13:19 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 01:30:23 +0900</lastBuildDate>
+<item>
+<title>【デジタル庁】「ガバメントAI 源内 ガバナンス・セキュリティ・セーフティに関する基準（「源内基準」）」を更新しました</title>
+<link>https://www.digital.go.jp/policies/genai</link>
+<guid isPermaLink="false">5b5e72c5aa72af5a3624406e302df800</guid>
+<pubDate>Tue, 08 Dec 2026 15:00:00 +0900</pubDate>
+<category>デジタル庁</category>
+</item>
+<item>
+<title>【厚労省】妊娠・出産・産後における診療やケアの内容等に関する検討会 議論の整理</title>
+<link>https://www.mhlw.go.jp/stf/newpage_20261208_00001.html</link>
+<guid isPermaLink="false">1c10f3a20996c4547105ee16bedabcbc</guid>
+<pubDate>Tue, 08 Dec 2026 11:23:00 +0900</pubDate>
+<category>厚労省</category>
+</item>
+<item>
+<title>【こ家庁/会見】中司大臣記者会見（令和8年12月8日）を掲載しました</title>
+<link>https://www.cfa.go.jp/speech/897e41e2</link>
+<guid isPermaLink="false">860f42cf2c23895734405ce718960cf0</guid>
+<pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+<category>会見</category>
+</item>
 <item>
 <title>【首相官邸】木原内閣官房長官は第２回ＡＩ・デジタル改革推進会議を開催しました</title>
 <link>https://www.kantei.go.jp/jp/pages/20261207choukan_aidigital.html</link>
@@ -1034,27 +1055,6 @@
 <guid isPermaLink="false">e90e8c6c5da159418a650ec7cc1f2b44</guid>
 <pubDate>Wed, 04 Nov 2026 17:57:18 +0900</pubDate>
 <category>ページ更新</category>
-</item>
-<item>
-<title>【こ家庁/報道発表】第26回健やか親子21推進本部総会の開催について掲載しました</title>
-<link>https://www.cfa.go.jp/press/e6c80e6c-f7e7-4205-9dd7-215023b7577f</link>
-<guid isPermaLink="false">c827599f05dffa5ad39e6bec32a57e51</guid>
-<pubDate>Wed, 04 Nov 2026 09:00:00 +0900</pubDate>
-<category>報道発表</category>
-</item>
-<item>
-<title>【こ家庁/報道発表】こども家庭審議会幼児期までのこどもの育ち部会こどもの預かりサービスの在り方に関する専門委員会(第3回)について掲載しました</title>
-<link>https://www.cfa.go.jp/press/aec42643-7ded-4738-96b4-1570aaea9a37</link>
-<guid isPermaLink="false">05cebfe6eaa7933bc610631fff9c965a</guid>
-<pubDate>Wed, 04 Nov 2026 09:00:00 +0900</pubDate>
-<category>報道発表</category>
-</item>
-<item>
-<title>【こ家庁/調達情報】意見招請：令和9年度要保護児童等に関する情報共有システムに係る運用・保守業務及び改修業務一式を掲載しました</title>
-<link>https://www.cfa.go.jp/procurement/portal</link>
-<guid isPermaLink="false">f49b232a5753a0ccc3d318eda1b525ad</guid>
-<pubDate>Wed, 04 Nov 2026 09:00:00 +0900</pubDate>
-<category>調達情報</category>
 </item>
 </channel>
 </rss>

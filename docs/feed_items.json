@@ -1,5 +1,26 @@
 [
  {
+  "guid": "5b5e72c5aa72af5a3624406e302df800",
+  "title": "【デジタル庁】「ガバメントAI 源内 ガバナンス・セキュリティ・セーフティに関する基準（「源内基準」）」を更新しました",
+  "link": "https://www.digital.go.jp/policies/genai",
+  "category": "デジタル庁",
+  "pub_iso": "2026-12-08T15:00:00+09:00"
+ },
+ {
+  "guid": "1c10f3a20996c4547105ee16bedabcbc",
+  "title": "【厚労省】妊娠・出産・産後における診療やケアの内容等に関する検討会 議論の整理",
+  "link": "https://www.mhlw.go.jp/stf/newpage_20261208_00001.html",
+  "category": "厚労省",
+  "pub_iso": "2026-12-08T11:23:00+09:00"
+ },
+ {
+  "guid": "860f42cf2c23895734405ce718960cf0",
+  "title": "【こ家庁/会見】中司大臣記者会見（令和8年12月8日）を掲載しました",
+  "link": "https://www.cfa.go.jp/speech/897e41e2",
+  "category": "会見",
+  "pub_iso": "2026-12-08T09:00:00+09:00"
+ },
+ {
   "guid": "c664ffbca0f681f64084443f4f91e8cd",
   "title": "【首相官邸】木原内閣官房長官は第２回ＡＩ・デジタル改革推進会議を開催しました",
   "link": "https://www.kantei.go.jp/jp/pages/20261207choukan_aidigital.html",
@@ -1027,26 +1048,5 @@
   "link": "https://www.cfa.go.jp/policies/hoiku/daredemo-tsuen",
   "category": "ページ更新",
   "pub_iso": "2026-11-04T17:57:18.134375+09:00"
- },
- {
-  "guid": "c827599f05dffa5ad39e6bec32a57e51",
-  "title": "【こ家庁/報道発表】第26回健やか親子21推進本部総会の開催について掲載しました",
-  "link": "https://www.cfa.go.jp/press/e6c80e6c-f7e7-4205-9dd7-215023b7577f",
-  "category": "報道発表",
-  "pub_iso": "2026-11-04T09:00:00+09:00"
- },
- {
-  "guid": "05cebfe6eaa7933bc610631fff9c965a",
-  "title": "【こ家庁/報道発表】こども家庭審議会幼児期までのこどもの育ち部会こどもの預かりサービスの在り方に関する専門委員会(第3回)について掲載しました",
-  "link": "https://www.cfa.go.jp/press/aec42643-7ded-4738-96b4-1570aaea9a37",
-  "category": "報道発表",
-  "pub_iso": "2026-11-04T09:00:00+09:00"
- },
- {
-  "guid": "f49b232a5753a0ccc3d318eda1b525ad",
-  "title": "【こ家庁/調達情報】意見招請：令和9年度要保護児童等に関する情報共有システムに係る運用・保守業務及び改修業務一式を掲載しました",
-  "link": "https://www.cfa.go.jp/procurement/portal",
-  "category": "調達情報",
-  "pub_iso": "2026-11-04T09:00:00+09:00"
  }
 ]
