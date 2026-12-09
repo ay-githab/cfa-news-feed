@@ -7,6 +7,27 @@
   "pub_iso": "2026-12-10T09:00:00+09:00"
  },
  {
+  "guid": "640d0d22a4694cdf03482a593e1f1671",
+  "title": "【デジタル庁】ガバメントAI 源内に関する「源内利用状況ダッシュボード」の解説動画を掲載しました",
+  "link": "https://www.digital.go.jp/policies/genai/9e605683-217d-464a-876a-342214d0a743",
+  "category": "デジタル庁",
+  "pub_iso": "2026-12-09T15:00:00+09:00"
+ },
+ {
+  "guid": "375ddc34f8631e1cb8a1eee591e22c15",
+  "title": "【こ家庁/報道発表】こども性暴力防止法に関するシステムを当面運用しないことに伴う代替方策等に関する自治体・事業者向け説明会の開催について（オンライン）について掲載しました",
+  "link": "https://www.cfa.go.jp/press/488e8743-e39b-4c0f-9be5-94e0b7168a9e",
+  "category": "報道発表",
+  "pub_iso": "2026-12-09T09:00:00+09:00"
+ },
+ {
+  "guid": "3cc1be703f7e76a2af0746baba6691d3",
+  "title": "【こ家庁/会議等】児童虐待防止対策部会（第9回）の会議資料を掲載しました",
+  "link": "https://www.cfa.go.jp/councils/shingikai/gyakutai_boushi/6f02f41c",
+  "category": "会議等",
+  "pub_iso": "2026-12-09T09:00:00+09:00"
+ },
+ {
   "guid": "5b5e72c5aa72af5a3624406e302df800",
   "title": "【デジタル庁】「ガバメントAI 源内 ガバナンス・セキュリティ・セーフティに関する基準（「源内基準」）」を更新しました",
   "link": "https://www.digital.go.jp/policies/genai",
@@ -1025,27 +1046,6 @@
   "guid": "51952d146a0c3d296de815326d4cdbb5",
   "title": "【WAM/ページ更新】ここdeサーチ WAM連絡板（自治体向け・要確認）：本文変更（11/04 17:57）",
   "link": "https://www.wam.go.jp/content/wamnet/pcpub/top/kdmsys/",
-  "category": "ページ更新",
-  "pub_iso": "2026-11-04T17:57:18.134375+09:00"
- },
- {
-  "guid": "83addd40b4ad999ef77388ea151cedf2",
-  "title": "【こ家庁/ページ更新】こ家庁 調達ポータル案内（入札公告・意見招請）：本文変更（11/04 17:57）",
-  "link": "https://www.cfa.go.jp/procurement/portal",
-  "category": "ページ更新",
-  "pub_iso": "2026-11-04T17:57:18.134375+09:00"
- },
- {
-  "guid": "87d0f0b7a18a7ba08ec2c96f51352718",
-  "title": "【デジタル庁/ページ更新】デジタル庁 共通機能の標準仕様：資料追加2・本文変更（11/04 17:57）",
-  "link": "https://www.digital.go.jp/policies/local_governments/common-feature-specification",
-  "category": "ページ更新",
-  "pub_iso": "2026-11-04T17:57:18.134375+09:00"
- },
- {
-  "guid": "bbd6912708b234bf8d1ebab297122b8b",
-  "title": "【こ家庁/ページ更新】こ家庁 保育トップ（指針・要録様式・ガイドライン）：本文変更（11/04 17:57）",
-  "link": "https://www.cfa.go.jp/policies/hoiku",
   "category": "ページ更新",
   "pub_iso": "2026-11-04T17:57:18.134375+09:00"
  }
