@@ -1,5 +1,12 @@
 [
  {
+  "guid": "16868878d6bee74439f11ae11be57085",
+  "title": "【こ家庁/政策】社会全体でこどもの悩みを受け止める全国フォーラムの開催について掲載しました",
+  "link": "https://www.cfa.go.jp/policies/ijime-boushi/r08-nayami-forum",
+  "category": "政策",
+  "pub_iso": "2026-12-10T09:00:00+09:00"
+ },
+ {
   "guid": "5b5e72c5aa72af5a3624406e302df800",
   "title": "【デジタル庁】「ガバメントAI 源内 ガバナンス・セキュリティ・セーフティに関する基準（「源内基準」）」を更新しました",
   "link": "https://www.digital.go.jp/policies/genai",
@@ -1039,13 +1046,6 @@
   "guid": "bbd6912708b234bf8d1ebab297122b8b",
   "title": "【こ家庁/ページ更新】こ家庁 保育トップ（指針・要録様式・ガイドライン）：本文変更（11/04 17:57）",
   "link": "https://www.cfa.go.jp/policies/hoiku",
-  "category": "ページ更新",
-  "pub_iso": "2026-11-04T17:57:18.134375+09:00"
- },
- {
-  "guid": "e90e8c6c5da159418a650ec7cc1f2b44",
-  "title": "【こ家庁/ページ更新】こども誰でも通園制度：資料追加4・本文変更（11/04 17:57）",
-  "link": "https://www.cfa.go.jp/policies/hoiku/daredemo-tsuen",
   "category": "ページ更新",
   "pub_iso": "2026-11-04T17:57:18.134375+09:00"
  }
