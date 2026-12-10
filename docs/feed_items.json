@@ -7,6 +7,27 @@
   "pub_iso": "2026-12-10T15:22:00+09:00"
  },
  {
+  "guid": "e742e9ab7857d6e55437f03985ba1ffa",
+  "title": "【こ家庁/政策】「こども性暴力防止法」に関する弁護士への相談支援を開始します（民間の中小規模事業者向け）",
+  "link": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/lawyer",
+  "category": "政策",
+  "pub_iso": "2026-12-10T09:00:00+09:00"
+ },
+ {
+  "guid": "b8a6814b0e6b4423ec2b22abb2703c48",
+  "title": "【こ家庁/報道発表】こども性暴力防止法に関する弁護士への相談支援を開始します",
+  "link": "https://www.cfa.go.jp/press/6e912785-b5e3-458f-b23f-80a7270d390a",
+  "category": "報道発表",
+  "pub_iso": "2026-12-10T09:00:00+09:00"
+ },
+ {
+  "guid": "c94c6530c11a9fee97771d4e93cddba1",
+  "title": "【こ家庁/報道発表】第22回 人工妊娠中絶一時金認定審査部会の開催について掲載しました",
+  "link": "https://www.cfa.go.jp/press/6831997a-3623-4415-8f86-a300df17e336",
+  "category": "報道発表",
+  "pub_iso": "2026-12-10T09:00:00+09:00"
+ },
+ {
   "guid": "41ca612442e55a587431e8f10c792669",
   "title": "【こ家庁/報道発表】第17回子ども・子育て支援等分科会開催について掲載しました",
   "link": "https://www.cfa.go.jp/press/fcdf3bc5-28e2-46d4-9e11-a866b1d45972",
@@ -1027,26 +1048,5 @@
   "link": "https://www.cfa.go.jp/press/1eb99558-05d6-4be2-89ab-e7632c518668",
   "category": "報道発表",
   "pub_iso": "2026-11-06T09:00:00+09:00"
- },
- {
-  "guid": "fc7e8d719c4fa988719e2f5e58ae719d",
-  "title": "【デジタル庁】ガバメントAI 源内に関する「国会答弁作成支援AIアプリ 基本機能編」の解説動画を掲載しました",
-  "link": "https://www.digital.go.jp/policies/genai/a53afc92-729a-46ce-9b86-8d9a33053edf",
-  "category": "デジタル庁",
-  "pub_iso": "2026-11-05T14:49:00+09:00"
- },
- {
-  "guid": "1cbb2b10367df78b0c1f48804fa284c2",
-  "title": "【こ家庁/報道発表】第21回 補償金・優生手術等一時金認定審査部会の開催について掲載しました",
-  "link": "https://www.cfa.go.jp/press/fdcfed06-0a19-4b1b-ad04-a1b7a4bf7e92",
-  "category": "報道発表",
-  "pub_iso": "2026-11-05T09:00:00+09:00"
- },
- {
-  "guid": "7959abef10b5945159fadea224ccd638",
-  "title": "【こ家庁/報道発表】第5回 児童買春・児童ポルノ被害児童の保護施策に関する検証・評価専門委員会について掲載しました",
-  "link": "https://www.cfa.go.jp/press/dd847759-44c6-4bd2-858d-81038a60a74f",
-  "category": "報道発表",
-  "pub_iso": "2026-11-05T09:00:00+09:00"
  }
 ]
