@@ -5,7 +5,28 @@
 <link>https://www.cfa.go.jp/news</link>
 <description>こども家庭庁の新着全量と、4省庁RSSのこども政策関連記事をまとめた非公式フィードです(社内情報収集用)</description>
 <language>ja</language>
-<lastBuildDate>Wed, 16 Dec 2026 01:39:01 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 16:57:21 +0900</lastBuildDate>
+<item>
+<title>【デジタル庁】自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）に係る「医療費助成オンライン資格確認の導入済み医療機関・薬局リスト」「システム利用規約（医療機関等向け）」を更新しました</title>
+<link>https://www.digital.go.jp/policies/health/public-medical-hub</link>
+<guid isPermaLink="false">110cf3d861f6b6039591c010db08fd78</guid>
+<pubDate>Wed, 16 Dec 2026 15:00:00 +0900</pubDate>
+<category>デジタル庁</category>
+</item>
+<item>
+<title>【デジタル庁】AI・デジタル改革推進会議（第2回）の議事録を掲載しました</title>
+<link>https://www.digital.go.jp/councils/ai_digital/030f4a66-ed3d-44f6-88db-4108b394e5cd</link>
+<guid isPermaLink="false">61b5322d1c14a175b50864a9a46fc9e8</guid>
+<pubDate>Wed, 16 Dec 2026 15:00:00 +0900</pubDate>
+<category>デジタル庁</category>
+</item>
+<item>
+<title>【こ家庁/報道発表】第4回乳幼児の健康診査等のあり方に関する検討会開催について掲載しました</title>
+<link>https://www.cfa.go.jp/press/7f423711-28e0-40fc-b4f9-d72cf8a40b0a</link>
+<guid isPermaLink="false">4c87daa00aa1562cb35f31381433d727</guid>
+<pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+<category>報道発表</category>
+</item>
 <item>
 <title>【こ家庁/政策】第2回こどもに対する暴力をなくすためのグローバル閣僚会合（2026年11月18日・19日、フィリピン）への参加について掲載しました</title>
 <link>https://www.cfa.go.jp/policies/international/20261118</link>
@@ -1034,27 +1055,6 @@
 <guid isPermaLink="false">21ca96aa5f38eebd67d9ac45c5343581</guid>
 <pubDate>Wed, 11 Nov 2026 07:15:53 +0900</pubDate>
 <category>ページ更新</category>
-</item>
-<item>
-<title>【WAM/ページ更新】ここdeサーチ WAM連絡板（自治体向け・要確認）：本文変更（11/11 07:15）</title>
-<link>https://www.wam.go.jp/content/wamnet/pcpub/top/kdmsys/</link>
-<guid isPermaLink="false">6b8f8ff5234fb8a2c0dfae6215ff30e4</guid>
-<pubDate>Wed, 11 Nov 2026 07:15:53 +0900</pubDate>
-<category>ページ更新</category>
-</item>
-<item>
-<title>【こ家庁/ページ更新】こども誰でも通園制度：資料追加1・本文変更（11/10 17:15）</title>
-<link>https://www.cfa.go.jp/policies/hoiku/daredemo-tsuen</link>
-<guid isPermaLink="false">8be1a5c91fbe8e42598aa8a8a993ffc5</guid>
-<pubDate>Tue, 10 Nov 2026 17:15:25 +0900</pubDate>
-<category>ページ更新</category>
-</item>
-<item>
-<title>【こ家庁/報道発表】こどもとともに成長する企業構想 フラッグシップ企業を発表しました</title>
-<link>https://www.cfa.go.jp/press/9b95e378-b813-45ae-9716-dbee3e54db8f</link>
-<guid isPermaLink="false">36f0cbed2acf08c2f494c75c23ae1806</guid>
-<pubDate>Tue, 10 Nov 2026 09:00:00 +0900</pubDate>
-<category>報道発表</category>
 </item>
 </channel>
 </rss>
