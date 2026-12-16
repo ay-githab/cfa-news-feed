@@ -5,7 +5,7 @@
 <link>https://www.cfa.go.jp/news</link>
 <description>こども家庭庁の新着全量と、4省庁RSSのこども政策関連記事をまとめた非公式フィードです(社内情報収集用)</description>
 <language>ja</language>
-<lastBuildDate>Wed, 16 Dec 2026 16:57:21 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 03:49:46 +0900</lastBuildDate>
 <item>
 <title>【デジタル庁】自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）に係る「医療費助成オンライン資格確認の導入済み医療機関・薬局リスト」「システム利用規約（医療機関等向け）」を更新しました</title>
 <link>https://www.digital.go.jp/policies/health/public-medical-hub</link>
@@ -19,6 +19,13 @@
 <guid isPermaLink="false">61b5322d1c14a175b50864a9a46fc9e8</guid>
 <pubDate>Wed, 16 Dec 2026 15:00:00 +0900</pubDate>
 <category>デジタル庁</category>
+</item>
+<item>
+<title>【こ家庁/会議等】人工妊娠中絶一時金認定審査部会（第22回）の会議資料を掲載しました</title>
+<link>https://www.cfa.go.jp/councils/jinkoninshinchuzetsu-ichijikin/de869c6b</link>
+<guid isPermaLink="false">9262d4138cca564aed8c1c38e5fe4350</guid>
+<pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+<category>会議等</category>
 </item>
 <item>
 <title>【こ家庁/報道発表】第4回乳幼児の健康診査等のあり方に関する検討会開催について掲載しました</title>
@@ -1048,13 +1055,6 @@
 <guid isPermaLink="false">38460da8221020efdb2d4a6fa5643b2e</guid>
 <pubDate>Wed, 11 Nov 2026 09:00:00 +0900</pubDate>
 <category>会議等</category>
-</item>
-<item>
-<title>【WAM/ページ更新】ここdeサーチ WAM連絡板（施設向け）：本文変更（11/11 07:15）</title>
-<link>https://www.wam.go.jp/content/wamnet/pcpub/top/kdmsys/jigyo/</link>
-<guid isPermaLink="false">21ca96aa5f38eebd67d9ac45c5343581</guid>
-<pubDate>Wed, 11 Nov 2026 07:15:53 +0900</pubDate>
-<category>ページ更新</category>
 </item>
 </channel>
 </rss>
