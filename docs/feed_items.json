@@ -1,5 +1,33 @@
 [
  {
+  "guid": "2d0b199c04e6f23060d9f0d5f6de7d63",
+  "title": "【こ家庁/ページ更新】保活情報連携基盤：資料追加8・本文変更（12/17 17:34）",
+  "link": "https://www.cfa.go.jp/policies/hoiku/hokatsujoho-jichitaimuke",
+  "category": "ページ更新",
+  "pub_iso": "2026-12-17T17:34:43.445803+09:00"
+ },
+ {
+  "guid": "4270ab652d8b1a4d1f408d5f26c1ad7a",
+  "title": "【WAM/ページ更新】ここdeサーチ WAM連絡板（自治体向け・要確認）：本文変更（12/17 17:34）",
+  "link": "https://www.wam.go.jp/content/wamnet/pcpub/top/kdmsys/",
+  "category": "ページ更新",
+  "pub_iso": "2026-12-17T17:34:43.445803+09:00"
+ },
+ {
+  "guid": "36aabd51b0710ad2eb048b01a1ef70a4",
+  "title": "【こ家庁/ページ更新】こ家庁 調達ポータル案内（入札公告・意見招請）：本文変更（12/17 17:34）",
+  "link": "https://www.cfa.go.jp/procurement/portal",
+  "category": "ページ更新",
+  "pub_iso": "2026-12-17T17:34:43.445803+09:00"
+ },
+ {
+  "guid": "b5f2673ea7465940bc68fd1c5deb57d0",
+  "title": "【デジタル庁/ページ更新】デジタル庁 基幹業務システムの統一・標準化（親ページ）：本文変更（12/17 17:34）",
+  "link": "https://www.digital.go.jp/policies/local_governments",
+  "category": "ページ更新",
+  "pub_iso": "2026-12-17T17:34:43.445803+09:00"
+ },
+ {
   "guid": "cd4ec963b43baaaf77c846c73e7143c4",
   "title": "【デジタル庁】AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します",
   "link": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
@@ -1020,33 +1048,5 @@
   "link": "https://www.cfa.go.jp/procurement/portal",
   "category": "調達情報",
   "pub_iso": "2026-11-13T09:00:00+09:00"
- },
- {
-  "guid": "bf8245907718ce9b5b038c42e09fa295",
-  "title": "【こ家庁/会議等】補償金・優生手術等一時金認定審査部会（第21回）の議事要旨を掲載しました",
-  "link": "https://www.cfa.go.jp/councils/hoshokin-yuseishujutsu/9455a714",
-  "category": "会議等",
-  "pub_iso": "2026-11-13T09:00:00+09:00"
- },
- {
-  "guid": "78694e90b00fb9c15806d53438d27409",
-  "title": "【首相官邸】高市総理はフィジカルＡＩ関連企業との意見交換会を行いました",
-  "link": "https://www.kantei.go.jp/jp/105/actions/202611/12ikenkoukan.html",
-  "category": "首相官邸",
-  "pub_iso": "2026-11-12T20:00:00+09:00"
- },
- {
-  "guid": "c81dcb766a9a7f11648c5225c01bd381",
-  "title": "【デジタル庁】一般競争入札：令和8年度AIを活用した情報システム調達の評価に係る調査等業務を掲載しました",
-  "link": "https://www.digital.go.jp/procurement",
-  "category": "デジタル庁",
-  "pub_iso": "2026-11-12T15:00:00+09:00"
- },
- {
-  "guid": "3b928dc5986d42b6827bcfaaa88ee6cc",
-  "title": "【こ家庁/報道発表】みて かんじて つながる劇体験～優良児童劇等公演事業～令和8年12月19日（土）鳥取県琴浦町にて開催",
-  "link": "https://www.cfa.go.jp/press/442afcfc-3428-43f0-bb4e-de7159b79682",
-  "category": "報道発表",
-  "pub_iso": "2026-11-12T09:00:00+09:00"
  }
 ]
