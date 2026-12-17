@@ -275,6 +275,40 @@ check("13a 1日以上遅れの記事は検知時刻＋タイトルに公表日�
 it_old = fc.make_item("こ家庁", "調達情報", "テスト（公表10/13）", "https://www.cfa.go.jp/x", datetime.now(fc.JST))
 check("13b 検知時刻のRSS日時が現在時刻になる", abs((datetime.fromisoformat(it_old["pub_iso"]) - datetime.now(fc.JST)).total_seconds()) < 5)
 
+# 14) 重要ページの専用Slack通知(★予算ページなど alert=true の対象)
+cfg_alert = json.load(open("watch_targets.json", encoding="utf-8"))
+bud = [t for t in cfg_alert["targets"] if t["id"] == "budget"]
+check("14a 予算ページが監視対象に入っている", len(bud) == 1 and bud[0]["url"] == "https://www.cfa.go.jp/policies/budget" and bud[0].get("alert") and bud[0].get("critical"), str(bud[:1])[:80])
+check("14b 予算ページの名前に★が付いている(通知で見分けるため)", bud and bud[0]["name"].startswith("★"), bud[0]["name"] if bud else "")
+alerts_sample = [{"name": "★こ家庁 予算・決算・税制等", "url": "https://www.cfa.go.jp/policies/budget",
+                  "details": ["資料追加: 令和9年度予算概算要求のポイント\n   https://www.cfa.go.jp/x.pdf", "本文が変わりました(2か所)"]}]
+txt = wp.build_alert_text(cfg_alert["alert_settings"], alerts_sample)
+check("14c 通知本文にメンション・対象名・URLが入る", "<!channel>" in txt and "★こ家庁" in txt and "https://www.cfa.go.jp/policies/budget" in txt, txt.splitlines()[0])
+sent = []
+_urlopen = wp.urllib.request.urlopen
+wp.urllib.request.urlopen = lambda req, **k: sent.append(req.full_url) or type("R", (), {"read": lambda s: b"ok"})()
+_test_flag = fc.TEST
+fc.TEST = False
+os.environ.pop("SLACK_ALERT_WEBHOOK_URL", None)
+check("14d Webhook未設定なら送信しない(エラーにもしない)", wp.send_alert(cfg_alert, alerts_sample) == "skipped_no_webhook" and not sent)
+os.environ["SLACK_ALERT_WEBHOOK_URL"] = "https://evil.example.com/hook"
+check("14e Slack以外のURLには送らない", wp.send_alert(cfg_alert, alerts_sample) == "skipped_bad_url" and not sent)
+os.environ["SLACK_ALERT_WEBHOOK_URL"] = "https://hooks.slack.com/services/XXX/YYY/ZZZ"
+check("14f Slack Webhookが設定されていれば送信する", wp.send_alert(cfg_alert, alerts_sample) == "sent" and sent == ["https://hooks.slack.com/services/XXX/YYY/ZZZ"])
+def _boom(req, **k): raise RuntimeError("timeout")
+wp.urllib.request.urlopen = _boom
+check("14g 送信失敗でも処理は止めず警告に残す", wp.send_alert(cfg_alert, alerts_sample) == "failed" and any("専用通知" in w for w in wp.WARNINGS))
+fc.TEST = True
+check("14h テストモードでは本物のSlackに送らない", wp.send_alert(cfg_alert, alerts_sample) == "skipped_test")
+wp.urllib.request.urlopen = _urlopen
+fc.TEST = _test_flag
+os.environ.pop("SLACK_ALERT_WEBHOOK_URL", None)
+src_wp = open("watch_pages.py", encoding="utf-8").read()
+check("14i 変化・取得失敗のどちらでも通知対象になるコードがある", src_wp.count('if t.get("alert"):') == 2)
+check("14j 通知するのは alert=true の2対象(予算・分科会)だけ。他の17対象は従来どおりRSSのみ", sorted(t["id"] for t in cfg_alert["targets"] if t.get("alert")) == ["budget", "shingikai_kk"], f"alert対象={[t['id'] for t in cfg_alert['targets'] if t.get('alert')]}")
+sk = [t for t in cfg_alert["targets"] if t["id"] == "shingikai_kk"]
+check("14k 分科会ページが★・alert・criticalで監視対象に入っている", len(sk) == 1 and sk[0]["name"].startswith("★") and sk[0].get("alert") and sk[0].get("critical") and sk[0]["url"].endswith("/kodomo_kosodate"))
+
 import platform
 print("\n合格 %d / %d  (Python %s)" % (sum(1 for r in R if r[1]), len(R), platform.python_version()))
 sys.exit(0 if all(r[1] for r in R) else 1)

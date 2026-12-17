@@ -1,6 +1,27 @@
 {
-  "_説明": "watch_pages.py が巡回するページ。attachments: none=リンク一覧のみ / headers=更新日時・サイズ比較 / hash=ダウンロードして中身まで比較。attachment_filter は対象を絞る正規表現。 critical=true の対象は取得失敗を重要警告として扱い、実行を失敗で終える(通知が飛ぶ)。 allowed_hosts 以外のホストへは一切アクセスしない(ページ内リンク・リダイレクト先も含む)。 通常実行は headers 対象を一覧比較のみ(HEADしない)、hash 対象だけHEAD＋必要時ダウンロード。週次深掘りで全添付を確認。時間上限: 通常900秒/深掘り2400秒、対象ごと90/300秒。超過分は次回に再開。 施設管理PF本体(hoiku-pf.cfa.go.jp)は利用者限定(HTTP 403)のため対象外。公式公開ページ shisetu_pf で代替。",
+  "_説明": "watch_pages.py が巡回するページ。attachments: none=リンク一覧のみ / headers=更新日時・サイズ比較 / hash=ダウンロードして中身まで比較。attachment_filter は対象を絞る正規表現。 critical=true の対象は取得失敗を重要警告として扱い、実行を失敗で終える(通知が飛ぶ)。 allowed_hosts 以外のホストへは一切アクセスしない(ページ内リンク・リダイレクト先も含む)。 通常実行は headers 対象を一覧比較のみ(HEADしない)、hash 対象だけHEAD＋必要時ダウンロード。週次深掘りで全添付を確認。時間上限: 通常900秒/深掘り2400秒、対象ごと90/300秒。超過分は次回に再開。 施設管理PF本体(hoiku-pf.cfa.go.jp)は利用者限定(HTTP 403)のため対象外。公式公開ページ shisetu_pf で代替。 alert=true の対象に変化・取得失敗があったときは、専用のSlack Webhook(環境変数 SLACK_ALERT_WEBHOOK_URL)へメンション付きで通知する(RSS経由の通常配信とは別)。alert_settings でメンションと見出しを変える。Webhookが未設定のときは何もしない。",
   "targets": [
+    {
+      "id": "budget",
+      "name": "★こ家庁 予算・決算・税制等",
+      "url": "https://www.cfa.go.jp/policies/budget",
+      "tier": 1,
+      "attachments": "headers",
+      "max_attachments": 80,
+      "critical": true,
+      "alert": true
+    },
+    {
+      "id": "shingikai_kk",
+      "name": "★こども家庭審議会 子ども・子育て支援等分科会",
+      "url": "https://www.cfa.go.jp/councils/shingikai/kodomo_kosodate",
+      "tier": 1,
+      "attachments": "headers",
+      "max_attachments": 40,
+      "critical": true,
+      "alert": true,
+      "_メモ": "各回の資料は回ごとの子ページにあるため、この一覧ページでは「新しい回の追加(本文変更)」を検知する。資料の中身の整理はAI要約(次段階)"
+    },
     {
       "id": "hokatsu",
       "name": "保活情報連携基盤",
@@ -168,11 +189,6 @@
       "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0122?anken=0000000000000627033&cla=2&chankbn=0&chancnt=0&lan=1"
     },
     {
-      "id": "shingikai_kk",
-      "name": "子ども・子育て支援等分科会（URL推測）",
-      "url": "https://www.cfa.go.jp/councils/shingikai/kodomo_kosodate"
-    },
-    {
       "id": "soumu_rss",
       "name": "総務省RSS",
       "url": "https://www.soumu.go.jp/news.rdf"
@@ -189,5 +205,11 @@
     "hoiku-pf.cfa.go.jp",
     "www.soumu.go.jp",
     "www.mext.go.jp"
-  ]
+  ],
+  "alert_settings": {
+    "_説明": "alert=true の対象の専用通知。webhook_env の環境変数(GitHub Secrets)にSlackのIncoming Webhook URLを入れる。mention を空にするとメンションなし。",
+    "webhook_env": "SLACK_ALERT_WEBHOOK_URL",
+    "mention": "<!channel>",
+    "title": "重要ページが更新されました"
+  }
 }

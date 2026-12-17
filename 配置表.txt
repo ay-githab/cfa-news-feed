@@ -1,0 +1,14 @@
+予算ページ・分科会ページの監視追加＋専用Slack通知（2026-12-17）
+
+GitHub上の置き場所（すべて「上書き」。mainブランチ）
+  watch_targets.json              → リポジトリ直下
+  watch_pages.py                  → リポジトリ直下
+  .github/workflows/build-feed.yml → .github/workflows/
+  tests/test_local.py             → tests/
+  tests/last_result.txt           → tests/
+
+変更点
+  1. 監視対象に ★こ家庁 予算・決算・税制等 と ★子ども・子育て支援等分科会 を追加（Tier1・重要対象）
+  2. この2つが変化／取得失敗したとき、専用Slack Webhook（Secret: SLACK_ALERT_WEBHOOK_URL）へ @channel 付きで通知
+  3. Webhook未設定のあいだは通知しないだけで、他は今までどおり動く
+  ローカルテスト 64/64 合格

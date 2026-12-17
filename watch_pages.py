@@ -35,9 +35,11 @@ import difflib
 import hashlib
 import io
 import json
+import os
 import re
 import sys
 import time
+import urllib.request
 import zipfile
 from datetime import datetime
 from pathlib import Path
@@ -426,6 +428,50 @@ def check_attachment(att, prev, mode, deep, cap_bytes, metrics, offline_cur=None
     return state, None
 
 
+# ---- 重要ページの専用Slack通知 -------------------------------------------------
+# alert=true の対象に変化・取得失敗があったときだけ、別チャンネルのWebhookへメンション付きで送る。
+# 通常のRSS配信(docs/feed.xml)とは別経路。Webhook未設定でもエラーにしない。
+ALERT_URL_PREFIX = "https://hooks.slack.com/"   # 送り先はSlack公式のみ(設定ミス・書き換え対策)
+
+
+def build_alert_text(settings, alerts):
+    """専用通知の本文を組み立てる。"""
+    mention = (settings.get("mention") or "").strip()
+    head = settings.get("title") or "重要ページが更新されました"
+    lines = [(mention + " :rotating_light: " + head).strip()]
+    for a in alerts:
+        lines.append(f"*{a['name']}*（{NOW.strftime('%m/%d %H:%M')}）")
+        for d in a["details"][:5]:
+            lines.append("• " + " ".join(d.split())[:200])
+        lines.append(a["url"])
+    return "\n".join(lines)[:3000]
+
+
+def send_alert(cfg, alerts):
+    """専用チャンネルへ通知する。テストモード・Webhook未設定・送信失敗でも本体は止めない。"""
+    settings = cfg.get("alert_settings", {})
+    text = build_alert_text(settings, alerts)
+    url = os.environ.get(settings.get("webhook_env", "SLACK_ALERT_WEBHOOK_URL"), "").strip()
+    if fc.TEST:
+        print("ALERT(テストモードのため送信しません):\n" + text)
+        return "skipped_test"
+    if not url:
+        print("ALERT(Webhook未設定のため送信しません):\n" + text)
+        return "skipped_no_webhook"
+    if not url.startswith(ALERT_URL_PREFIX):
+        warn("専用通知: Webhook URLがSlack公式(hooks.slack.com)ではないため送信しませんでした")
+        return "skipped_bad_url"
+    try:
+        req = urllib.request.Request(url, data=json.dumps({"text": text}).encode("utf-8"),
+                                     headers={"Content-Type": "application/json"})
+        urllib.request.urlopen(req, timeout=20).read()
+        print(f"ALERT: 専用通知を送信しました({len(alerts)}件)")
+        return "sent"
+    except Exception as e:
+        warn("専用通知の送信に失敗しました: " + type(e).__name__)   # URL(秘密)は出力しない
+        return "failed"
+
+
 # ---- ページ1件の確認 -----------------------------------------------------------
 def check_target(t, prev, deep, deadline, offline=None):
     """
@@ -603,6 +649,7 @@ def main():
     targets = sorted(cfg["targets"], key=order_key)
 
     events, feed_items, report, metrics_all = [], [], [], {}
+    alerts = []
     failures, critical_failures, pending = 0, [], []
     for t in targets:
         if time.time() > run_deadline:
@@ -628,6 +675,9 @@ def main():
             warn(f"{tag}{t['name']}: " + "; ".join(changes))
             if t.get("critical"):
                 critical_failures.append(t["name"])
+            if t.get("alert"):
+                alerts.append({"name": t["name"], "url": t["url"],
+                               "details": ["取得に失敗しました: " + "; ".join(changes)]})
             report.append((t["name"], "取得失敗" + ("（重要対象）" if t.get("critical") else ""), changes, m))
             continue
         if args.save_snapshot and not args.offline:
@@ -656,6 +706,8 @@ def main():
             if n_add: parts.append(f"資料追加{n_add}")
             if n_rep: parts.append(f"差し替え{n_rep}")
             if n_txt: parts.append("本文変更")
+            if t.get("alert"):
+                alerts.append({"name": t["name"], "url": t["url"], "details": real})
             title = f"{t['name']}：" + "・".join(parts or ["更新"]) + f"（{NOW.strftime('%m/%d %H:%M')}）"
             feed_items.append(fc.make_item(t.get("source", "こ家庁"), "ページ更新", title, t["url"], NOW))
 
@@ -676,6 +728,7 @@ def main():
         merged, added = fc.merge_items(fc.load_state(), feed_items)
         fc.write_feed(merged)
         print(f"feed: {added} item(s) added for page changes")
+    alert_result = send_alert(cfg, alerts) if alerts else "none"
 
     total = state["_metrics"]["total_seconds"]
     md = [f"# ページ監視 結果 {NOW.strftime('%Y-%m-%d %H:%M')} (mode={fc.MODE}, deep={args.deep}, offline={args.offline}) 合計 {total} 秒", ""]
@@ -702,6 +755,7 @@ def main():
                       {"targets": len(cfg["targets"]), "processed": len(metrics_all), "failures": failures,
                        "critical_failures": critical_failures, "pending": pending, "changes": len(feed_items),
                        "total_seconds": total, "deep": args.deep, "warnings": WARNINGS,
+                       "alerts": len(alerts), "alert_result": alert_result,
                        "stages": {"fetch": status, "state_saved": "ok", "feed": "ok"}})
     if WARNINGS:
         p = fc.DATA_DIR / "run_warnings.txt"
