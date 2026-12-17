@@ -123,6 +123,8 @@ def build_feed(items):
         ]
         if it.get("category"):
             parts.append(f"<category>{escape(it['category'])}</category>")
+        if it.get("description"):   # 記事ページの冒頭文(2026/12 追加。無い記事は第1期と同じ形のまま)
+            parts.append(f"<description>{escape(it['description'])}</description>")
         parts.append("</item>")
     parts += ["</channel>", "</rss>"]
     return "\n".join(parts)

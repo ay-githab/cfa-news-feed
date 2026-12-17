@@ -125,6 +125,53 @@ def get(url):
     return resp
 
 
+# ---- 記事ページの冒頭文(Slack表示用) -------------------------------------------
+# SlackのRSSアプリは本文が無いとリンク先の決まり文句(サイト共通の説明)を表示してしまうため、
+# こ家庁の新着記事はページを1回開いて冒頭文を RSS の description に入れる。
+LEAD_MAX_FETCH = 20     # 1回の実行で冒頭文を取りに行く記事数の上限(超えた分は冒頭文なしで配信)
+LEAD_CHARS = 200        # 冒頭文の長さ
+
+
+def page_lead(html, title=""):
+    """記事ページの本文の最初の数行を返す(見出し・日付・短いラベル行は除く。個人情報は伏字)。"""
+    from watch_pages import extract_main_text, mask_pii
+    _, text, _ = extract_main_text(html)
+    lines, total = [], 0
+    for s in text.splitlines():
+        if len(s) < 12:
+            continue                                  # パンくず・ラベル・日付など
+        if title and (s in title or title in s):
+            continue                                  # タイトルの繰り返し
+        if re.match(r"(最終更新日|公開日|掲載日|更新日)", s):
+            continue
+        lines.append(s)
+        total += len(s)
+        if total >= LEAD_CHARS:
+            break
+    return mask_pii(" ".join(lines))[:LEAD_CHARS]
+
+
+def add_leads(items):
+    """こ家庁の新着候補に冒頭文を付ける。取れなくても配信は止めない。戻り値: 付けた件数"""
+    n = 0
+    for it in items:
+        if n >= LEAD_MAX_FETCH:
+            break
+        if not it["link"].startswith("https://www.cfa.go.jp/"):
+            continue
+        try:
+            r = get(it["link"])
+            if "html" not in r.headers.get("Content-Type", ""):
+                continue
+            lead = page_lead(r.text, it["title"])
+            if lead:
+                it["description"] = lead
+                n += 1
+        except Exception as e:
+            warn(f"冒頭文の取得失敗(配信は続行): {it['link']} {type(e).__name__}")
+    return n
+
+
 # ---- こ家庁 一覧ページの解析 -----------------------------------------------
 def parse_cfa_list(html):
     """1ページ分のHTMLから記事を取り出す。戻り値: [(category, title, link, date)]"""
@@ -387,7 +434,11 @@ def main():
     if relevant_proc:
         cases_added = update_cases(relevant_proc, fetch_portal_case_map())
 
-    # 6) RSS 更新
+    # 6) RSS 更新(こ家庁の新着候補には記事ページの冒頭文を付ける)
+    known_now = {it["guid"] for it in existing}
+    leads = add_leads([it for it in feed_candidates if it["guid"] not in known_now])
+    if leads:
+        print(f"冒頭文を付けた記事: {leads}件")
     merged, added = fc.merge_items(existing, feed_candidates)
     try:
         fc.write_feed(merged)

@@ -309,6 +309,31 @@ check("14j 通知するのは alert=true の2対象(予算・分科会)だけ。
 sk = [t for t in cfg_alert["targets"] if t["id"] == "shingikai_kk"]
 check("14k 分科会ページが★・alert・criticalで監視対象に入っている", len(sk) == 1 and sk[0]["name"].startswith("★") and sk[0].get("alert") and sk[0].get("critical") and sk[0]["url"].endswith("/kodomo_kosodate"))
 
+# 15) Slack表示用の冒頭文(description)
+html15 = """<html><head><title>x</title></head><body><nav>ホーム > 政策 > 保育</nav><header>こども家庭庁</header>
+<main><h1>保育業務施設管理プラットフォームの利用説明会を開催します</h1><p>2026年12月17日</p><p>最終更新日：2026年12月17日</p>
+<p>こども家庭庁では、保育業務施設管理プラットフォームの令和8年7月からの利用開始に向け、自治体職員向けの説明会をオンラインで開催します。</p>
+<p>申込み・お問い合わせは保育政策課（担当: 山田太郎、電話 03-6771-8030）まで。</p></main>
+<footer>こども家庭庁は、こどもがまんなかの社会を実現するために</footer></body></html>"""
+lead = sc.page_lead(html15, "保育業務施設管理プラットフォームの利用説明会を開催します")
+check("15a 冒頭文は本文から始まる(タイトル・日付・ナビは除く)", lead.startswith("こども家庭庁では、保育業務") and "2026年12月17日" not in lead and "ホーム >" not in lead and "こどもがまんなか" not in lead, lead[:60])
+check("15b 冒頭文の個人情報は伏字", "山田太郎" not in lead and "03-6771" not in lead, lead[-60:])
+check("15c 冒頭文は200字以内", len(lead) <= sc.LEAD_CHARS, str(len(lead)))
+it15 = fc.make_item("こ家庁", "政策", "t", "https://www.cfa.go.jp/x", datetime(2026,12,17,9,tzinfo=fc.JST)); it15["description"] = lead
+x15 = fc.build_feed([it15])
+check("15d RSSに description として入る(XMLエスケープ済み)", "<description>こども家庭庁では" in x15 and "&" not in lead.replace("&amp;",""), "")
+check("15e 冒頭文の無い記事のRSSは第1期と同一のまま(6aで確認済み)", R[[r[0] for r in R].index("6a feed.xml の形式が第1期と同一")][1])
+_g = sc.get
+sc.get = lambda u: type("R",(),{"headers":{"Content-Type":"text/html"},"text":html15})()
+cand = [fc.make_item("こ家庁","政策","t1","https://www.cfa.go.jp/a",datetime.now(fc.JST)), fc.make_item("内閣府","","t2","https://www.cao.go.jp/b",datetime.now(fc.JST))]
+n15 = sc.add_leads(cand)
+check("15f こ家庁の記事だけ冒頭文を取りに行く(他省庁は従来どおり)", n15 == 1 and "description" in cand[0] and "description" not in cand[1])
+def _boom15(u): raise RuntimeError("503")
+sc.get = _boom15
+n15b = sc.add_leads([fc.make_item("こ家庁","政策","t3","https://www.cfa.go.jp/c",datetime.now(fc.JST))])
+check("15g 冒頭文が取れなくても配信は止めない(警告のみ)", n15b == 0 and any("冒頭文" in w for w in sc.WARNINGS))
+sc.get = _g
+
 import platform
 print("\n合格 %d / %d  (Python %s)" % (sum(1 for r in R if r[1]), len(R), platform.python_version()))
 sys.exit(0 if all(r[1] for r in R) else 1)
