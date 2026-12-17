@@ -43,6 +43,8 @@ jobs:
         if: steps.flags.outputs.watch == '1'
         continue-on-error: true   # 重要対象の失敗でも先に push まで進め、最後に失敗扱いにする
         timeout-minutes: 42       # 内部の時間上限(通常15分/深掘り40分)に達すると未処理分は次回に回る
+        env:
+          SLACK_ALERT_WEBHOOK_URL: ${{ secrets.SLACK_ALERT_WEBHOOK_URL }}   # 重要ページ(★予算など)の専用通知先。未設定なら通知しないだけ
         run: |
           if [ "${{ steps.flags.outputs.deep }}" = "1" ]; then python watch_pages.py --deep; else python watch_pages.py; fi
 
