@@ -305,7 +305,8 @@ fc.TEST = _test_flag
 os.environ.pop("SLACK_ALERT_WEBHOOK_URL", None)
 src_wp = open("watch_pages.py", encoding="utf-8").read()
 check("14i 変化・取得失敗のどちらでも通知対象になるコードがある", src_wp.count('if t.get("alert"):') == 2)
-check("14j 通知するのは alert=true の2対象(予算・分科会)だけ。他の17対象は従来どおりRSSのみ", sorted(t["id"] for t in cfg_alert["targets"] if t.get("alert")) == ["budget", "shingikai_kk"], f"alert対象={[t['id'] for t in cfg_alert['targets'] if t.get('alert')]}")
+check("14j 通知するのは alert=true の5対象(予算・分科会・保活基盤・施設管理PF・ここdeサーチ)だけ", sorted(t["id"] for t in cfg_alert["targets"] if t.get("alert")) == ["budget", "hokatsu", "kokodesearch_cfa", "shingikai_kk", "shisetu_pf"], f"alert対象={[t['id'] for t in cfg_alert['targets'] if t.get('alert')]}")
+check("14l alert対象はすべて名前に★が付いている", all(t["name"].startswith("★") for t in cfg_alert["targets"] if t.get("alert")))
 sk = [t for t in cfg_alert["targets"] if t["id"] == "shingikai_kk"]
 check("14k 分科会ページが★・alert・criticalで監視対象に入っている", len(sk) == 1 and sk[0]["name"].startswith("★") and sk[0].get("alert") and sk[0].get("critical") and sk[0]["url"].endswith("/kodomo_kosodate"))
 
@@ -333,6 +334,14 @@ sc.get = _boom15
 n15b = sc.add_leads([fc.make_item("こ家庁","政策","t3","https://www.cfa.go.jp/c",datetime.now(fc.JST))])
 check("15g 冒頭文が取れなくても配信は止めない(警告のみ)", n15b == 0 and any("冒頭文" in w for w in sc.WARNINGS))
 sc.get = _g
+
+# 16) ページ更新の投稿本文(変化の内容)
+cs = wp.change_summary(["資料追加: 令和8年度保育ICT推進加算 加算要件（PDF／1.9MB）\n   https://www.cfa.go.jp/x.pdf", "本文が変わりました(2か所)\n   「参画申請について」の内容が変化(18行→21行)\n   見出し追加「保育施設等への周知について」(5行)", "資料削除(リンクが消えました): 古いマニュアル"])
+check("16a 資料追加はファイル名まで出し、URLは省く", "資料追加: 令和8年度保育ICT推進加算" in cs and "https://" not in cs, cs[:80])
+check("16b 本文変更はどの見出しかまで出す", "参画申請について" in cs and "保育施設等への周知" in cs)
+check("16c 長すぎる場合は600字で切る", len(wp.change_summary(["資料追加: " + "あ"*100]*20)) <= 601)
+src_wp2 = open("watch_pages.py", encoding="utf-8").read()
+check("16d ページ更新のRSS投稿に description を付けるコードがある", 'item["description"] = change_summary(real)' in src_wp2)
 
 import platform
 print("\n合格 %d / %d  (Python %s)" % (sum(1 for r in R if r[1]), len(R), platform.python_version()))

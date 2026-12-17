@@ -24,13 +24,14 @@
     },
     {
       "id": "hokatsu",
-      "name": "保活情報連携基盤",
+      "name": "★保活情報連携基盤",
       "url": "https://www.cfa.go.jp/policies/hoiku/hokatsujoho-jichitaimuke",
       "tier": 1,
       "attachments": "hash",
       "size_cap_mb": 20,
       "critical": true,
-      "max_attachments": 40
+      "max_attachments": 40,
+      "alert": true
     },
     {
       "id": "hokatsu_archive",
@@ -42,22 +43,24 @@
     },
     {
       "id": "shisetu_pf",
-      "name": "保育業務施設管理PF",
+      "name": "★保育業務施設管理PF",
       "url": "https://www.cfa.go.jp/policies/hoiku/shisetu-pf",
       "tier": 1,
       "attachments": "hash",
       "size_cap_mb": 10,
       "max_attachments": 40,
       "critical": true,
-      "attachment_filter": "\\.(csv|xlsx|xlsm|zip)(\\?|$)|マニュアル|FAQ|よくある|仕様|様式"
+      "attachment_filter": "\\.(csv|xlsx|xlsm|zip)(\\?|$)|マニュアル|FAQ|よくある|仕様|様式",
+      "alert": true
     },
     {
       "id": "kokodesearch_cfa",
-      "name": "ここdeサーチ（こ家庁ページ）",
+      "name": "★ここdeサーチ（こ家庁ページ）",
       "url": "https://www.cfa.go.jp/policies/kokoseido/kokodesearch",
       "tier": 1,
       "attachments": "headers",
-      "critical": true
+      "critical": true,
+      "alert": true
     },
     {
       "id": "kokodesearch_wam",

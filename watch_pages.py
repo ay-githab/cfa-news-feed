@@ -447,6 +447,19 @@ def build_alert_text(settings, alerts):
     return "\n".join(lines)[:3000]
 
 
+def change_summary(changes, limit=600):
+    """変化の一覧を Slack 投稿用の短い本文にする(資料追加はファイル名まで、URLは省く)。"""
+    out = []
+    for c in changes:
+        first = c.split("\n")[0].strip()
+        if first.startswith("本文が変わりました"):
+            heads = [" ".join(x.split()) for x in c.split("\n")[1:6]]
+            first = first + ("：" + "／".join(h for h in heads if h) if heads else "")
+        out.append("・" + first)
+    text = "\n".join(out)
+    return text[:limit] + ("…" if len(text) > limit else "")
+
+
 def send_alert(cfg, alerts):
     """専用チャンネルへ通知する。テストモード・Webhook未設定・送信失敗でも本体は止めない。"""
     settings = cfg.get("alert_settings", {})
@@ -709,7 +722,9 @@ def main():
             if t.get("alert"):
                 alerts.append({"name": t["name"], "url": t["url"], "details": real})
             title = f"{t['name']}：" + "・".join(parts or ["更新"]) + f"（{NOW.strftime('%m/%d %H:%M')}）"
-            feed_items.append(fc.make_item(t.get("source", "こ家庁"), "ページ更新", title, t["url"], NOW))
+            item = fc.make_item(t.get("source", "こ家庁"), "ページ更新", title, t["url"], NOW)
+            item["description"] = change_summary(real)      # Slack投稿に変化の内容を出す(2026/12 追加)
+            feed_items.append(item)
 
     state["_pending"] = pending
     state["_metrics"] = {"at": NOW.isoformat(timespec="seconds"), "deep": args.deep, "targets": metrics_all,
