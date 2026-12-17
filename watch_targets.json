@@ -7,7 +7,7 @@
       "url": "https://www.cfa.go.jp/policies/budget",
       "tier": 1,
       "attachments": "headers",
-      "max_attachments": 80,
+      "max_attachments": 150,
       "critical": true,
       "alert": true
     },
