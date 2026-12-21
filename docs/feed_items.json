@@ -1,5 +1,28 @@
 [
  {
+  "guid": "5c0b4756379618b25886e75aac74ac8d",
+  "title": "【デジタル庁】AI・デジタル改革推進専門調査会（第1回・第2回）の議事録を掲載しました",
+  "link": "https://www.digital.go.jp/councils/ai-digital-expert",
+  "category": "デジタル庁",
+  "pub_iso": "2026-12-21T09:57:00+09:00"
+ },
+ {
+  "guid": "81507b57dd2fdf42351c01822880b02e",
+  "title": "【こ家庁/組織情報】障害者である職員の任免状況（令和8年6月1日現在）を掲載しました。",
+  "link": "https://www.cfa.go.jp/about/shougaisha_ninmen",
+  "category": "組織情報",
+  "pub_iso": "2026-12-21T09:00:00+09:00",
+  "description": "「障害者の雇用の促進等に関する法律（昭和35年法律第123号）」に基づき、厚生労働省に通報した、こども家庭庁における「障害者である職員の任免状況」は以下のとおりです。 障害者である職員の任免の状況（令和8年6月1日現在）（PDF／172KB） 障害者である職員の任免の状況（令和7年6月1日現在）（PDF／153KB） 障害者である職員の任免の状況（令和6年6月1日現在）（PDF／127KB） 障害"
+ },
+ {
+  "guid": "4c26247db3fed05e4c52d18811abdd06",
+  "title": "【こ家庁/会議等】第9回特別養子縁組に関する支援の在り方に関する専門委員会について掲載しました",
+  "link": "https://www.cfa.go.jp/councils/shingikai/shakai_katei/tokubetsu-yoshi/5ae252c6",
+  "category": "会議等",
+  "pub_iso": "2026-12-21T09:00:00+09:00",
+  "description": "特別養子縁組に関する支援の在り方に関する専門委員会（第9回） 日時：令和8年12月24日（木） 9時30分から12時30分 場所：こども家庭庁 14階 共用中会議室 第9回特別養子縁組に関する支援の在り方に関する専門委員会のライブ配信 第8回における議論の整理について 特別養子縁組成立前の支援（実親（生みの父母）に対する支援）について 特別養子縁組成立後の支援について"
+ },
+ {
   "guid": "d5c5face709fd0ac889d57b26e32ee7e",
   "title": "【こ家庁/ページ更新】★こ家庁 予算・決算・税制等：資料追加6（12/20 03:13）",
   "link": "https://www.cfa.go.jp/policies/budget",
@@ -1041,26 +1064,5 @@
   "link": "https://www.cfa.go.jp/councils/shingikai/shakai_katei/tokubetsu-yoshi/1bec26a7",
   "category": "会議等",
   "pub_iso": "2026-11-19T09:00:00+09:00"
- },
- {
-  "guid": "789417a3b483565e5b4a2243b1ba20b8",
-  "title": "【デジタル庁】調達仕様書等の意見招請に対する回答：「令和9年度マイナアプリおよびPC版マイナポータルアプリの運用・保守業務一式」を掲載しました",
-  "link": "https://www.digital.go.jp/procurement/invitation-answer",
-  "category": "デジタル庁",
-  "pub_iso": "2026-11-18T15:00:00+09:00"
- },
- {
-  "guid": "fb10c27b2d28839f0c086cd8b285bca8",
-  "title": "【こ家庁/政策】社会総がかりで取り組むいじめ・不登校対策に向けた全国フォーラムの開催について掲載しました",
-  "link": "https://www.cfa.go.jp/policies/ijime-boushi/r08-ijime-futokoforum",
-  "category": "政策",
-  "pub_iso": "2026-11-18T09:00:00+09:00"
- },
- {
-  "guid": "7a04fef47ff02b93ba18bd5db88d3690",
-  "title": "【こ家庁/調達情報】意見招請：子ども・子育て支援勘定業務関連システム ガバメントクラウド上での再構築に係るテスト・切替 業務を掲載しました",
-  "link": "https://www.cfa.go.jp/procurement",
-  "category": "調達情報",
-  "pub_iso": "2026-11-18T09:00:00+09:00"
  }
 ]
