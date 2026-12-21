@@ -5,13 +5,36 @@
 <link>https://www.cfa.go.jp/news</link>
 <description>こども家庭庁の新着全量と、4省庁RSSのこども政策関連記事をまとめた非公式フィードです(社内情報収集用)</description>
 <language>ja</language>
-<lastBuildDate>Mon, 21 Dec 2026 10:05:05 +0900</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 16:10:21 +0900</lastBuildDate>
+<item>
+<title>【デジタル庁】ガバメントAI 源内に関する「【開発記録】国会答弁作成支援AI ①前例なき挑戦の始まり」の動画を掲載しました</title>
+<link>https://www.digital.go.jp/policies/genai/c989adea-bfbb-4765-b3ea-7e7273d2f278</link>
+<guid isPermaLink="false">3f32357c65e0a397aab9d6a0b0e92ad0</guid>
+<pubDate>Mon, 21 Dec 2026 15:00:00 +0900</pubDate>
+<category>デジタル庁</category>
+</item>
 <item>
 <title>【デジタル庁】AI・デジタル改革推進専門調査会（第1回・第2回）の議事録を掲載しました</title>
 <link>https://www.digital.go.jp/councils/ai-digital-expert</link>
 <guid isPermaLink="false">5c0b4756379618b25886e75aac74ac8d</guid>
 <pubDate>Mon, 21 Dec 2026 09:57:00 +0900</pubDate>
 <category>デジタル庁</category>
+</item>
+<item>
+<title>【こ家庁/報道発表】第9回特別養子縁組に関する支援の在り方に関する専門委員会の開催について掲載しました</title>
+<link>https://www.cfa.go.jp/press/e34f61dd-5075-4fb3-9c4d-7785d482caa7</link>
+<guid isPermaLink="false">24b6c47a6ded5905e2d3dcae4c63a771</guid>
+<pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+<category>報道発表</category>
+<description>第9回特別養子縁組に関する支援の在り方に関する専門委員会の開催について、お知らせします。 第9回特別養子縁組に関する支援の在り方に関する専門委員会の開催について（PDF／324KB）</description>
+</item>
+<item>
+<title>【こ家庁/会議等】青少年インターネット環境の整備等に関する検討会（第75回）の開催案内を掲載しました</title>
+<link>https://www.cfa.go.jp/councils/internet-kaigi/1ea0f985</link>
+<guid isPermaLink="false">bb155f520617b3af13f7f49484944e6e</guid>
+<pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+<category>会議等</category>
+<description>青少年インターネット環境の整備等に関する検討会 第75回会合 令和8年12月23日（水） ※傍聴希望者を受け付けます。傍聴を希望される方は、12月22日（火）16時00分までに からお申し込みください。 議題 高校生ICT Conference 2026 最終報告</description>
 </item>
 <item>
 <title>【こ家庁/組織情報】障害者である職員の任免状況（令和8年6月1日現在）を掲載しました。</title>
@@ -1096,27 +1119,6 @@
 <guid isPermaLink="false">ef12ddba5c2b9348f2713e0692e6cb0a</guid>
 <pubDate>Thu, 19 Nov 2026 09:00:00 +0900</pubDate>
 <category>報道発表</category>
-</item>
-<item>
-<title>【こ家庁/会議等】青少年インターネット環境整備法の在り方等に関する検討ワーキンググループ（第13回）の開催案内を掲載しました</title>
-<link>https://www.cfa.go.jp/councils/internet-kaigi/c76416e1</link>
-<guid isPermaLink="false">ccaa3665bfab5e5872be57e2fe88eae1</guid>
-<pubDate>Thu, 19 Nov 2026 09:00:00 +0900</pubDate>
-<category>会議等</category>
-</item>
-<item>
-<title>【こ家庁/報道発表】「第1回 保育の魅力フォトコンテスト」を開催します</title>
-<link>https://www.cfa.go.jp/press/1ff19f4a-c058-43ce-82ec-643a42fadb20</link>
-<guid isPermaLink="false">b7fa806c964be32dd0b209f4b9c1510b</guid>
-<pubDate>Thu, 19 Nov 2026 09:00:00 +0900</pubDate>
-<category>報道発表</category>
-</item>
-<item>
-<title>【こ家庁/会議等】第8回特別養子縁組に関する支援の在り方に関する専門委員会について掲載しました</title>
-<link>https://www.cfa.go.jp/councils/shingikai/shakai_katei/tokubetsu-yoshi/1bec26a7</link>
-<guid isPermaLink="false">d386891a74dee372f85308e9ad55504c</guid>
-<pubDate>Thu, 19 Nov 2026 09:00:00 +0900</pubDate>
-<category>会議等</category>
 </item>
 </channel>
 </rss>
