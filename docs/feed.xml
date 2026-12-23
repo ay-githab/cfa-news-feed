@@ -5,7 +5,33 @@
 <link>https://www.cfa.go.jp/news</link>
 <description>こども家庭庁の新着全量と、4省庁RSSのこども政策関連記事をまとめた非公式フィードです(社内情報収集用)</description>
 <language>ja</language>
-<lastBuildDate>Thu, 24 Dec 2026 02:10:18 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 07:48:54 +0900</lastBuildDate>
+<item>
+<title>【デジタル庁/ページ更新】デジタル庁 データ要件・連携要件の標準仕様：資料追加1・本文変更（12/24 07:47）</title>
+<link>https://www.digital.go.jp/policies/local_governments/specification</link>
+<guid isPermaLink="false">fce8088d88bf5f8ecd324127af85aca2</guid>
+<pubDate>Thu, 24 Dec 2026 07:47:45 +0900</pubDate>
+<category>ページ更新</category>
+<description>・本文が変わりました(3か所) 最終更新日: 2026年10月26日 → 2026年12月23日：「データ要件・連携要件の標準仕様」の内容が変化(4行→4行)／「新着情報」の内容が変化(17行→17行)／「各論 業務別データへのリンク」の内容が変化(66行→66行)
+・資料追加: 地方公共団体の基幹業務システムの標準仕様書についての全体バージョン第2.0版以降（人口動態調査事務システム及び火葬等許可システムについては第3.0版以降）の版数のもの（PDF／303KB）
+・資料削除(リンクが消えました): 地方公共団体の基幹業務システムの標準仕様書についての全体バージョン第2.0版以降（人口動態調査事務システム及び火葬等許可システムについては第3.0版以降）の版数のもの（PDF／529KB）</description>
+</item>
+<item>
+<title>【デジタル庁/ページ更新】デジタル庁 基幹業務システムの統一・標準化（親ページ）：本文変更（12/24 07:47）</title>
+<link>https://www.digital.go.jp/policies/local_governments</link>
+<guid isPermaLink="false">c0e9e9728a3150d36863c8a368f4ad93</guid>
+<pubDate>Thu, 24 Dec 2026 07:47:45 +0900</pubDate>
+<category>ページ更新</category>
+<description>・本文が変わりました(6か所) 最終更新日: 2026年12月17日 → 2026年12月23日：「地方公共団体の基幹業務システムの統一・標準化」の内容が変化(3行→3行)／「標準化対象事務と標準仕様策定」の内容が変化(23行→24行)／「データ要件・連携要件の標準」の内容が変化(21行→23行)／「各標準準拠システムに共通する非機能要件の標準」の内容が変化(27行→29行)／「共通機能（申請管理機能、団体内統合宛名機能等）の標準」の内容が変化(9行→11行)</description>
+</item>
+<item>
+<title>【こ家庁/ページ更新】こども性暴力防止法（日本版DBS）ガイドライン：本文変更（12/24 07:47）</title>
+<link>https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou</link>
+<guid isPermaLink="false">81819746f3d7b8ab4af12568590d0daa</guid>
+<pubDate>Thu, 24 Dec 2026 07:47:45 +0900</pubDate>
+<category>ページ更新</category>
+<description>・本文が変わりました(1か所)：「法令・通知」の内容が変化(105行→110行)</description>
+</item>
 <item>
 <title>【こ家庁/報道発表】第10回 こども家庭審議会成育医療等分科会の開催について掲載しました</title>
 <link>https://www.cfa.go.jp/press/5ad22bbf-0f0f-4d35-9df8-d0c33ee8b9a4</link>
@@ -1103,27 +1129,6 @@
 <guid isPermaLink="false">9208457814be95bebb6d3d320cbdab14</guid>
 <pubDate>Fri, 20 Nov 2026 09:00:00 +0900</pubDate>
 <category>会議等</category>
-</item>
-<item>
-<title>【こ家庁/会見】中司大臣記者会見（令和8年11月20日）を掲載しました</title>
-<link>https://www.cfa.go.jp/speech/3ccaacbe</link>
-<guid isPermaLink="false">5d739068447fab7c4d1e8d1d993e3bc2</guid>
-<pubDate>Fri, 20 Nov 2026 09:00:00 +0900</pubDate>
-<category>会見</category>
-</item>
-<item>
-<title>【こ家庁/会議等】「こども若者の自殺対策の推進に関するワーキンググループ（第1回）」について掲載しました</title>
-<link>https://www.cfa.go.jp/councils/workinggroup</link>
-<guid isPermaLink="false">56c341d1711723098d8d2286ed24ac77</guid>
-<pubDate>Fri, 20 Nov 2026 09:00:00 +0900</pubDate>
-<category>会議等</category>
-</item>
-<item>
-<title>【こ家庁/報道発表】第1回こども・若者の自殺対策の推進に関するワーキンググループの開催について掲載しました</title>
-<link>https://www.cfa.go.jp/press/cbd8762e-b8b9-487a-8d55-b795057c0798</link>
-<guid isPermaLink="false">65c72d028e0975ed4ed9286125ba8240</guid>
-<pubDate>Fri, 20 Nov 2026 09:00:00 +0900</pubDate>
-<category>報道発表</category>
 </item>
 </channel>
 </rss>
