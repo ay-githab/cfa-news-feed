@@ -5,7 +5,35 @@
 <link>https://www.cfa.go.jp/news</link>
 <description>こども家庭庁の新着全量と、4省庁RSSのこども政策関連記事をまとめた非公式フィードです(社内情報収集用)</description>
 <language>ja</language>
-<lastBuildDate>Thu, 24 Dec 2026 12:07:43 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 20:20:20 +0900</lastBuildDate>
+<item>
+<title>【内閣府】人工知能（AI）技術の利用と消費者問題に関する専門調査会報告書【12月22日付】</title>
+<link>https://www.cao.go.jp/consumer/iinkaikouhyou/2026/houkoku/202612_ai_houkoku.html</link>
+<guid isPermaLink="false">872b3e55597db88f9600cd4d9e74bcb3</guid>
+<pubDate>Thu, 24 Dec 2026 15:21:00 +0900</pubDate>
+<category>内閣府</category>
+</item>
+<item>
+<title>【内閣府】人工知能（AI）技術の利用と消費者問題に関する消費者委員会意見【12月23日付】</title>
+<link>https://www.cao.go.jp/consumer/iinkaikouhyou/2026/1223_iken.html</link>
+<guid isPermaLink="false">1c5977730f91134be41246253cc475b9</guid>
+<pubDate>Thu, 24 Dec 2026 15:21:00 +0900</pubDate>
+<category>内閣府</category>
+</item>
+<item>
+<title>【デジタル庁】AI時代における自動運転車の社会的ルールの在り方検討サブワーキンググループ（第7回）の議事録を掲載しました</title>
+<link>https://www.digital.go.jp/councils/mobility-subworking-group/381811c5-6db7-4cca-82d9-58b059286d5e</link>
+<guid isPermaLink="false">6a42407677a20716a510604913f8b34f</guid>
+<pubDate>Thu, 24 Dec 2026 15:00:00 +0900</pubDate>
+<category>デジタル庁</category>
+</item>
+<item>
+<title>【厚労省】令和７年度「高齢者虐待の防止、高齢者の養護者に対する支援等に関する法律」に基づく対応状況等に関する調査結果</title>
+<link>https://www.mhlw.go.jp/stf/newpage_78135.html</link>
+<guid isPermaLink="false">590755c785218c1a6df75e8486277ad4</guid>
+<pubDate>Thu, 24 Dec 2026 14:00:00 +0900</pubDate>
+<category>厚労省</category>
+</item>
 <item>
 <title>【こ家庁/報道発表】「こどもの未来応援基金」感謝状を贈呈しました</title>
 <link>https://www.cfa.go.jp/press/3f6f9abd-949f-41d6-a4db-43d876cf160c</link>
@@ -1106,34 +1134,6 @@
 <guid isPermaLink="false">20f4604fbc3c74a6b56d9c292c9bdbef</guid>
 <pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
 <category>調達情報</category>
-</item>
-<item>
-<title>【こ家庁/報道発表】第3回乳幼児の健康診査等のあり方に関する検討会の開催について掲載しました</title>
-<link>https://www.cfa.go.jp/press/b39826d5-5a3d-40da-bb6a-ff1d6bcbd021</link>
-<guid isPermaLink="false">813854ef348833c438f2f900b2684788</guid>
-<pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
-<category>報道発表</category>
-</item>
-<item>
-<title>【デジタル庁】AI・デジタル改革推進専門調査会の開催情報と資料を掲載しました</title>
-<link>https://www.digital.go.jp/councils/ai-digital-expert</link>
-<guid isPermaLink="false">453857fba7f3ea29aba3c38442f4384e</guid>
-<pubDate>Tue, 24 Nov 2026 12:00:00 +0900</pubDate>
-<category>デジタル庁</category>
-</item>
-<item>
-<title>【こ家庁/会見】中司大臣記者会見（令和8年11月24日）を掲載しました</title>
-<link>https://www.cfa.go.jp/speech/8b395dc4</link>
-<guid isPermaLink="false">f515449fcc16046ae3aec2ef4d84c7ee</guid>
-<pubDate>Tue, 24 Nov 2026 09:00:00 +0900</pubDate>
-<category>会見</category>
-</item>
-<item>
-<title>【こ家庁/報道発表】こども家庭審議会 幼児期までのこどもの育ち部会（第17回）の開催について掲載しました</title>
-<link>https://www.cfa.go.jp/press/3ad539f8-3eec-450f-8d2d-c928d0697f78</link>
-<guid isPermaLink="false">1c3a7c41f5d901a5666a971c93e3edec</guid>
-<pubDate>Tue, 24 Nov 2026 09:00:00 +0900</pubDate>
-<category>報道発表</category>
 </item>
 </channel>
 </rss>
