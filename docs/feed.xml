@@ -5,7 +5,7 @@
 <link>https://www.cfa.go.jp/news</link>
 <description>こども家庭庁の新着全量と、4省庁RSSのこども政策関連記事をまとめた非公式フィードです(社内情報収集用)</description>
 <language>ja</language>
-<lastBuildDate>Thu, 24 Dec 2026 20:20:20 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 03:37:51 +0900</lastBuildDate>
 <item>
 <title>【内閣府】人工知能（AI）技術の利用と消費者問題に関する専門調査会報告書【12月22日付】</title>
 <link>https://www.cao.go.jp/consumer/iinkaikouhyou/2026/houkoku/202612_ai_houkoku.html</link>
@@ -33,6 +33,14 @@
 <guid isPermaLink="false">590755c785218c1a6df75e8486277ad4</guid>
 <pubDate>Thu, 24 Dec 2026 14:00:00 +0900</pubDate>
 <category>厚労省</category>
+</item>
+<item>
+<title>【こ家庁/政策】第14回日中韓少子高齢化セミナーについて掲載しました</title>
+<link>https://www.cfa.go.jp/policies/international/spdap</link>
+<guid isPermaLink="false">db7944f3f831209239f7d5ce02f76334</guid>
+<pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+<category>政策</category>
+<description>日中韓3か国で定期的に高齢化の課題について交流を行う事業として、2010年より「日中韓高齢化セミナー」として開催されていました。2018年からは少子化もテーマに加え、2021年からは「日中韓少子高齢化セミナー」として開催されています（少子化については当初内閣府子ども・子育て本部が参加）。2023年のこども家庭庁設置に伴い、2023年からはこども家庭庁が厚生労働省と共に参加しています。 日中韓3か国</description>
 </item>
 <item>
 <title>【こ家庁/報道発表】「こどもの未来応援基金」感謝状を贈呈しました</title>
@@ -1127,13 +1135,6 @@
 <guid isPermaLink="false">cc9e91f3988f4cefa416438885be3854</guid>
 <pubDate>Thu, 26 Nov 2026 07:22:43 +0900</pubDate>
 <category>ページ更新</category>
-</item>
-<item>
-<title>【こ家庁/調達情報】意見招請：児童相談所におけるSNSを活用した全国一元的な相談支援体制の構築に係るシステムの運用・保守及び改修業務一式（令和9年度）を掲載しました</title>
-<link>https://www.cfa.go.jp/procurement</link>
-<guid isPermaLink="false">20f4604fbc3c74a6b56d9c292c9bdbef</guid>
-<pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
-<category>調達情報</category>
 </item>
 </channel>
 </rss>
