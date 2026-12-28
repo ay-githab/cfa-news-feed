@@ -5,7 +5,14 @@
 <link>https://www.cfa.go.jp/news</link>
 <description>こども家庭庁の新着全量と、4省庁RSSのこども政策関連記事をまとめた非公式フィードです(社内情報収集用)</description>
 <language>ja</language>
-<lastBuildDate>Mon, 28 Dec 2026 16:56:34 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 03:52:29 +0900</lastBuildDate>
+<item>
+<title>【デジタル庁】マイナポータルの一部機能停止に伴う各種申請・届出等への対応について</title>
+<link>https://www.digital.go.jp/press/20261228_01</link>
+<guid isPermaLink="false">1d48776d81b1139f52cd0e0f02be419f</guid>
+<pubDate>Mon, 28 Dec 2026 20:18:00 +0900</pubDate>
+<category>デジタル庁</category>
+</item>
 <item>
 <title>【デジタル庁】ガバメントAI 源内におけるAIソブリンティ確保のための基盤モデルの使用権の購入に係る公募について掲載しました</title>
 <link>https://www.digital.go.jp/policies/genai/cf9e35b6-77e5-4379-ba20-adcdba5bbb5b</link>
@@ -1172,13 +1179,6 @@
 <guid isPermaLink="false">63e9a308f5615bf14e795901163e9faf</guid>
 <pubDate>Fri, 27 Nov 2026 15:21:00 +0900</pubDate>
 <category>内閣府</category>
-</item>
-<item>
-<title>【デジタル庁】デジタル庁職員による生成AIの利用実績に関する資料を掲載しました</title>
-<link>https://www.digital.go.jp/news/08ded405-ca03-48c7-9b92-6b8878854a74</link>
-<guid isPermaLink="false">4ebe381ae46d40980e06fee2ea63f5ba</guid>
-<pubDate>Fri, 27 Nov 2026 15:00:00 +0900</pubDate>
-<category>デジタル庁</category>
 </item>
 </channel>
 </rss>

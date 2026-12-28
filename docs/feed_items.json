@@ -1,5 +1,12 @@
 [
  {
+  "guid": "1d48776d81b1139f52cd0e0f02be419f",
+  "title": "【デジタル庁】マイナポータルの一部機能停止に伴う各種申請・届出等への対応について",
+  "link": "https://www.digital.go.jp/press/20261228_01",
+  "category": "デジタル庁",
+  "pub_iso": "2026-12-28T20:18:00+09:00"
+ },
+ {
   "guid": "111fb333e6be0ffbf5ecd80ad79afd4d",
   "title": "【デジタル庁】ガバメントAI 源内におけるAIソブリンティ確保のための基盤モデルの使用権の購入に係る公募について掲載しました",
   "link": "https://www.digital.go.jp/policies/genai/cf9e35b6-77e5-4379-ba20-adcdba5bbb5b",
@@ -1087,12 +1094,5 @@
   "link": "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/015/shiryou/index.html",
   "category": "内閣府",
   "pub_iso": "2026-11-27T15:21:00+09:00"
- },
- {
-  "guid": "4ebe381ae46d40980e06fee2ea63f5ba",
-  "title": "【デジタル庁】デジタル庁職員による生成AIの利用実績に関する資料を掲載しました",
-  "link": "https://www.digital.go.jp/news/08ded405-ca03-48c7-9b92-6b8878854a74",
-  "category": "デジタル庁",
-  "pub_iso": "2026-11-27T15:00:00+09:00"
  }
 ]
