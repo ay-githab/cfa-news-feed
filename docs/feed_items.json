@@ -1,5 +1,35 @@
 [
  {
+  "guid": "111fb333e6be0ffbf5ecd80ad79afd4d",
+  "title": "【デジタル庁】ガバメントAI 源内におけるAIソブリンティ確保のための基盤モデルの使用権の購入に係る公募について掲載しました",
+  "link": "https://www.digital.go.jp/policies/genai/cf9e35b6-77e5-4379-ba20-adcdba5bbb5b",
+  "category": "デジタル庁",
+  "pub_iso": "2026-12-28T09:59:00+09:00"
+ },
+ {
+  "guid": "c7a84b8f434fa78bd97ac8623fd4c8d0",
+  "title": "【デジタル庁】公募公告：「ガバメントAI 源内におけるAIソブリンティ確保のための基盤モデルの使用権の購入」を掲載しました",
+  "link": "https://www.digital.go.jp/procurement/2f3eeaf7-51cf-4f80-923d-94a87536385e",
+  "category": "デジタル庁",
+  "pub_iso": "2026-12-28T09:57:00+09:00"
+ },
+ {
+  "guid": "383082f705f39abccffce7918faccd1b",
+  "title": "【こ家庁/会議等】第5回ひとり親家庭支援ワーキンググループの議事録を掲載しました",
+  "link": "https://www.cfa.go.jp/councils/shingikai/hinkon_hitorioya/db5ea08f",
+  "category": "会議等",
+  "pub_iso": "2026-12-28T09:00:00+09:00",
+  "description": "日時：令和8年11月16日（月）12時30分から14時30分 場所：こども家庭庁 共用中会議室（東京都千代田区霞が関3－2－5 霞が関ビルディング14F） ※オンライン配信は行いません。 ※傍聴希望者を受け付けます（若干名）。傍聴を希望される方は、11月13日15時00分までに 令和9年度予算概算要求について 改正民法施行後の状況等について 議事次第（PDF／114KB） 資料1 こども家庭庁 説"
+ },
+ {
+  "guid": "f6f090d75b8ee7c79c3ce294f27ab1a6",
+  "title": "【こ家庁/調達情報】一般競争入札：保育業務施設管理プラットフォームの運用・保守等業務（令和9年度～令和11年度）一式を掲載しました",
+  "link": "https://www.cfa.go.jp/procurement/service",
+  "category": "調達情報",
+  "pub_iso": "2026-12-28T09:00:00+09:00",
+  "description": "役務に関する情報を掲載します。 保育業務施設管理プラットフォームの運用・保守等業務（令和9年度～令和11年度）一式（公告日：令和8年12月28日）（PDF／195KB） 児童相談所と警察の情報共有・連携の実態とあり方に関する調査研究業務一式（公告日：令和8年12月7日）（PDF／261KB） 保育業務施設管理プラットフォームの軽微改修業務等（令和8年度）一式（公告日：令和8年10月13日）（PDF"
+ },
+ {
   "guid": "ef04f59222b1f66f93fc179da3f2d3f4",
   "title": "【こ家庁/ページ更新】★こ家庁 予算・決算・税制等：資料追加6・本文変更（12/27 17:37）",
   "link": "https://www.cfa.go.jp/policies/budget",
@@ -1062,34 +1092,6 @@
   "guid": "4ebe381ae46d40980e06fee2ea63f5ba",
   "title": "【デジタル庁】デジタル庁職員による生成AIの利用実績に関する資料を掲載しました",
   "link": "https://www.digital.go.jp/news/08ded405-ca03-48c7-9b92-6b8878854a74",
-  "category": "デジタル庁",
-  "pub_iso": "2026-11-27T15:00:00+09:00"
- },
- {
-  "guid": "dba9b64281988ca6c8b0b327d908775d",
-  "title": "【デジタル庁】ガバメントAI 源内の公式ロゴをリリースしました",
-  "link": "https://www.digital.go.jp/news/bfe6c5a3-8f12-4555-a98d-8a3502a307df",
-  "category": "デジタル庁",
-  "pub_iso": "2026-11-27T15:00:00+09:00"
- },
- {
-  "guid": "0ecb645267b187ad0feeb1b84021a327",
-  "title": "【デジタル庁】ガバメントAI 源内をOSS（オープンソースソフトウェア）として公開しました",
-  "link": "https://www.digital.go.jp/news/907c8e5d-2f4f-4bd7-9400-37c9f4221d7d",
-  "category": "デジタル庁",
-  "pub_iso": "2026-11-27T15:00:00+09:00"
- },
- {
-  "guid": "c78d1355cfbdceb3eb64422cdf041679",
-  "title": "【デジタル庁】【終了】ガバメントAIで試用する国内大規模言語モデル（LLM）の公募について",
-  "link": "https://www.digital.go.jp/news/1b093bba-a4c8-4001-8a92-ff3667a69198",
-  "category": "デジタル庁",
-  "pub_iso": "2026-11-27T15:00:00+09:00"
- },
- {
-  "guid": "e3ed9a8197383bb5113b73b178b82aa3",
-  "title": "【デジタル庁】ガバメントAIで試用する国内大規模言語モデル（LLM）の公募結果",
-  "link": "https://www.digital.go.jp/news/10d55c63-b3e1-42b9-9cc5-93a06943ae0e",
   "category": "デジタル庁",
   "pub_iso": "2026-11-27T15:00:00+09:00"
  }
