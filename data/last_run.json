@@ -1,7 +1,7 @@
 {
  "scraper": {
   "status": "ok",
-  "at": "2027-01-01T09:14:48+09:00",
+  "at": "2027-01-01T17:01:32+09:00",
   "details": {
    "news_pages": 2,
    "news_stop": "known_pages",
@@ -32,19 +32,19 @@
  },
  "watch_pages": {
   "status": "ok",
-  "at": "2026-12-27T17:40:13+09:00",
+  "at": "2027-01-01T17:03:00+09:00",
   "details": {
    "targets": 20,
    "processed": 20,
    "failures": 0,
    "critical_failures": [],
    "pending": [],
-   "changes": 6,
-   "total_seconds": 157.4,
+   "changes": 5,
+   "total_seconds": 88.5,
    "deep": false,
    "warnings": [],
-   "alerts": 2,
-   "alert_result": "sent",
+   "alerts": 0,
+   "alert_result": "none",
    "stages": {
     "fetch": "ok",
     "state_saved": "ok",
